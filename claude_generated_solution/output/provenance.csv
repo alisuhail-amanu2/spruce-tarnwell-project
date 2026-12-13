@@ -1,0 +1,977 @@
+name,tab,field,value,source
+Tarnwell Fell 4kW,meta data,brand,Tarnwell,config
+Tarnwell Fell 4kW,meta data,range,Fell,product name 'Fell 4' (tarnwell_product_specs.csv line 2)
+Tarnwell Fell 4kW,meta data,name,Tarnwell Fell 4kW,built: brand + range + rated capacity
+Tarnwell Fell 4kW,meta data,model number,TWM-04-R290,specs/PDF model numbers; MCS line 875 reads 'TWM04R290'
+Tarnwell Fell 4kW,meta data,mcs certificate numbers,HP9031/01,MCS export line 875
+Tarnwell Fell 4kW,meta data,height mm,750,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,meta data,width mm,1050,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,meta data,depth mm,420,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,meta data,weight kg,72,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,meta data,erp sound power level dB A,54,TW-DS-FELL-0406-UK_0325.pdf p1
+Tarnwell Fell 4kW,meta data,refrigerant type,R290,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,meta data,refrigerant quantity kg,0.55,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,meta data,rated capacity kW,4,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,meta data,minimum water content litres,20,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,meta data,nominal flow rate l per min,11.5,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,meta data,connection size,"G 1"" male",TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,meta data,integral expansion vessel capacity,None (fit one to suit the system),TW-IM-FELL-UK_issue4.pdf p3
+Tarnwell Fell 4kW,meta data,breaker needed,16A Type C MCB,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,meta data,min isolator rating,20A,TW-IM-FELL-UK_issue4.pdf p3
+Tarnwell Fell 4kW,meta data,Phase,1 PH,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,meta data,acceptable antifreeze,None - anti-freeze valves; do not fill with glycol,TW-IM-FELL-UK_issue4.pdf p3
+Tarnwell Fell 4kW,meta data,warranty,5 years standard - 7 years with a Tarnwell Partner,TW-DS-FELL-0406-UK_0325.pdf p1
+Tarnwell Fell 4kW,SCOPs,35,4.71,MCS HP9031/01 line 875
+Tarnwell Fell 4kW,SCOPs,36,4.64,MCS HP9031/01 line 875
+Tarnwell Fell 4kW,SCOPs,37,4.58,MCS HP9031/01 line 875
+Tarnwell Fell 4kW,SCOPs,38,4.51,MCS HP9031/01 line 875
+Tarnwell Fell 4kW,SCOPs,39,4.45,MCS HP9031/01 line 875
+Tarnwell Fell 4kW,SCOPs,40,4.38,MCS HP9031/01 line 875
+Tarnwell Fell 4kW,SCOPs,41,4.32,MCS HP9031/01 line 875
+Tarnwell Fell 4kW,SCOPs,42,4.26,MCS HP9031/01 line 875
+Tarnwell Fell 4kW,SCOPs,43,4.19,MCS HP9031/01 line 875
+Tarnwell Fell 4kW,SCOPs,44,4.13,MCS HP9031/01 line 875
+Tarnwell Fell 4kW,SCOPs,45,4.07,MCS HP9031/01 line 875
+Tarnwell Fell 4kW,SCOPs,46,4.01,MCS HP9031/01 line 875
+Tarnwell Fell 4kW,SCOPs,47,3.95,MCS HP9031/01 line 875
+Tarnwell Fell 4kW,SCOPs,48,3.90,MCS HP9031/01 line 875
+Tarnwell Fell 4kW,SCOPs,49,3.84,MCS HP9031/01 line 875
+Tarnwell Fell 4kW,SCOPs,50,3.78,MCS HP9031/01 line 875
+Tarnwell Fell 4kW,SCOPs,51,3.73,MCS HP9031/01 line 875
+Tarnwell Fell 4kW,SCOPs,52,3.68,MCS HP9031/01 line 875
+Tarnwell Fell 4kW,SCOPs,53,3.62,MCS HP9031/01 line 875
+Tarnwell Fell 4kW,SCOPs,54,3.57,MCS HP9031/01 line 875
+Tarnwell Fell 4kW,SCOPs,55,3.52,MCS HP9031/01 line 875
+Tarnwell Fell 4kW,Capacity,flow 35 / outdoor -5,4.0,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 35 / outdoor -5 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 35 / outdoor -3,4.1,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 35 / outdoor -3 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 35 / outdoor 0,4.3,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 35 / outdoor 0 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 35 / outdoor 2,4.4,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 35 / outdoor 2 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 40 / outdoor -5,3.9,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 40 / outdoor -5 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 40 / outdoor -3,4.0,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 40 / outdoor -3 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 40 / outdoor 0,4.2,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 40 / outdoor 0 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 40 / outdoor 2,4.3,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 40 / outdoor 2 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 45 / outdoor -5,3.8,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 45 / outdoor -5 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 45 / outdoor -3,3.9,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 45 / outdoor -3 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 45 / outdoor 0,4.1,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 45 / outdoor 0 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 45 / outdoor 2,4.2,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 45 / outdoor 2 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 50 / outdoor -5,3.6,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 50 / outdoor -5 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 50 / outdoor -3,3.8,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 50 / outdoor -3 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 50 / outdoor 0,3.9,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 50 / outdoor 0 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 50 / outdoor 2,4.0,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 50 / outdoor 2 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 55 / outdoor -5,3.5,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 55 / outdoor -5 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 55 / outdoor -3,3.6,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 55 / outdoor -3 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 55 / outdoor 0,3.8,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 55 / outdoor 0 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 55 / outdoor 2,3.9,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 4kW,Capacity,flow 55 / outdoor 2 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,meta data,brand,Tarnwell,config
+Tarnwell Fell 6kW,meta data,range,Fell,product name 'Fell 6' (tarnwell_product_specs.csv line 3)
+Tarnwell Fell 6kW,meta data,name,Tarnwell Fell 6kW,built: brand + range + rated capacity
+Tarnwell Fell 6kW,meta data,model number,TWM-06-R290,specs/PDF model numbers; MCS line 1029 reads 'TWM06R290'
+Tarnwell Fell 6kW,meta data,mcs certificate numbers,HP9031/02,MCS export line 1029
+Tarnwell Fell 6kW,meta data,height mm,750,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,meta data,width mm,1050,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,meta data,depth mm,420,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,meta data,weight kg,74,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,meta data,erp sound power level dB A,55,TW-DS-FELL-0406-UK_0325.pdf p1
+Tarnwell Fell 6kW,meta data,refrigerant type,R290,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,meta data,refrigerant quantity kg,0.55,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,meta data,rated capacity kW,6,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,meta data,minimum water content litres,20,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,meta data,nominal flow rate l per min,17.2,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,meta data,connection size,"G 1"" male",TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,meta data,integral expansion vessel capacity,None (fit one to suit the system),TW-IM-FELL-UK_issue4.pdf p3
+Tarnwell Fell 6kW,meta data,breaker needed,16A Type C MCB,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,meta data,min isolator rating,20A,TW-IM-FELL-UK_issue4.pdf p3
+Tarnwell Fell 6kW,meta data,Phase,1 PH,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,meta data,acceptable antifreeze,None - anti-freeze valves; do not fill with glycol,TW-IM-FELL-UK_issue4.pdf p3
+Tarnwell Fell 6kW,meta data,warranty,5 years standard - 7 years with a Tarnwell Partner,TW-DS-FELL-0406-UK_0325.pdf p1
+Tarnwell Fell 6kW,SCOPs,35,4.80,MCS HP9031/02 line 1029
+Tarnwell Fell 6kW,SCOPs,36,4.73,MCS HP9031/02 line 1029
+Tarnwell Fell 6kW,SCOPs,37,4.66,MCS HP9031/02 line 1029
+Tarnwell Fell 6kW,SCOPs,38,4.60,MCS HP9031/02 line 1029
+Tarnwell Fell 6kW,SCOPs,39,4.53,MCS HP9031/02 line 1029
+Tarnwell Fell 6kW,SCOPs,40,4.46,MCS HP9031/02 line 1029
+Tarnwell Fell 6kW,SCOPs,41,4.40,MCS HP9031/02 line 1029
+Tarnwell Fell 6kW,SCOPs,42,4.33,MCS HP9031/02 line 1029
+Tarnwell Fell 6kW,SCOPs,43,4.27,MCS HP9031/02 line 1029
+Tarnwell Fell 6kW,SCOPs,44,4.20,MCS HP9031/02 line 1029
+Tarnwell Fell 6kW,SCOPs,45,4.14,MCS HP9031/02 line 1029
+Tarnwell Fell 6kW,SCOPs,46,4.08,MCS HP9031/02 line 1029
+Tarnwell Fell 6kW,SCOPs,47,4.02,MCS HP9031/02 line 1029
+Tarnwell Fell 6kW,SCOPs,48,3.97,MCS HP9031/02 line 1029
+Tarnwell Fell 6kW,SCOPs,49,3.91,MCS HP9031/02 line 1029
+Tarnwell Fell 6kW,SCOPs,50,3.85,MCS HP9031/02 line 1029
+Tarnwell Fell 6kW,SCOPs,51,3.80,MCS HP9031/02 line 1029
+Tarnwell Fell 6kW,SCOPs,52,3.74,MCS HP9031/02 line 1029
+Tarnwell Fell 6kW,SCOPs,53,3.69,MCS HP9031/02 line 1029
+Tarnwell Fell 6kW,SCOPs,54,3.63,MCS HP9031/02 line 1029
+Tarnwell Fell 6kW,SCOPs,55,3.58,MCS HP9031/02 line 1029
+Tarnwell Fell 6kW,Capacity,flow 35 / outdoor -5,5.9,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 35 / outdoor -5 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 35 / outdoor -3,6.1,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 35 / outdoor -3 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 35 / outdoor 0,6.4,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 35 / outdoor 0 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 35 / outdoor 2,6.6,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 35 / outdoor 2 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 40 / outdoor -5,5.8,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 40 / outdoor -5 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 40 / outdoor -3,6.0,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 40 / outdoor -3 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 40 / outdoor 0,6.3,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 40 / outdoor 0 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 40 / outdoor 2,6.4,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 40 / outdoor 2 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 45 / outdoor -5,5.6,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 45 / outdoor -5 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 45 / outdoor -3,5.8,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 45 / outdoor -3 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 45 / outdoor 0,6.1,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 45 / outdoor 0 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 45 / outdoor 2,6.3,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 45 / outdoor 2 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 50 / outdoor -5,5.5,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 50 / outdoor -5 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 50 / outdoor -3,5.6,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 50 / outdoor -3 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 50 / outdoor 0,5.9,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 50 / outdoor 0 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 50 / outdoor 2,6.1,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 50 / outdoor 2 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 55 / outdoor -5,5.3,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 55 / outdoor -5 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 55 / outdoor -3,5.4,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 55 / outdoor -3 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 55 / outdoor 0,5.7,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 55 / outdoor 0 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 55 / outdoor 2,5.9,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 6kW,Capacity,flow 55 / outdoor 2 includes defrost,Yes,TW-DS-FELL-0406-UK_0325.pdf p2
+Tarnwell Fell 8kW,meta data,brand,Tarnwell,config
+Tarnwell Fell 8kW,meta data,range,Fell,product name 'Fell 8' (tarnwell_product_specs.csv line 4)
+Tarnwell Fell 8kW,meta data,name,Tarnwell Fell 8kW,built: brand + range + rated capacity
+Tarnwell Fell 8kW,meta data,model number,TWM-08-R290,specs/PDF model numbers; MCS line 1063 reads 'TWM08R290'
+Tarnwell Fell 8kW,meta data,mcs certificate numbers,HP9031/03,MCS export line 1063
+Tarnwell Fell 8kW,meta data,height mm,850,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,meta data,width mm,1150,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,meta data,depth mm,440,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,meta data,weight kg,92,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,meta data,erp sound power level dB A,58,TW-DS-FELL-0810-UK_0325.pdf p1
+Tarnwell Fell 8kW,meta data,refrigerant type,R290,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,meta data,refrigerant quantity kg,0.8,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,meta data,rated capacity kW,8,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,meta data,minimum water content litres,30,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,meta data,nominal flow rate l per min,23,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,meta data,connection size,"G 1"" male",TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,meta data,integral expansion vessel capacity,None (fit one to suit the system),TW-IM-FELL-UK_issue4.pdf p3
+Tarnwell Fell 8kW,meta data,breaker needed,20A Type C MCB,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,meta data,min isolator rating,25A,TW-IM-FELL-UK_issue4.pdf p3
+Tarnwell Fell 8kW,meta data,Phase,1 PH,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,meta data,acceptable antifreeze,None - anti-freeze valves; do not fill with glycol,TW-IM-FELL-UK_issue4.pdf p3
+Tarnwell Fell 8kW,meta data,warranty,5 years standard - 7 years with a Tarnwell Partner,TW-DS-FELL-0810-UK_0325.pdf p1
+Tarnwell Fell 8kW,SCOPs,35,4.86,MCS HP9031/03 line 1063
+Tarnwell Fell 8kW,SCOPs,36,4.79,MCS HP9031/03 line 1063
+Tarnwell Fell 8kW,SCOPs,37,4.72,MCS HP9031/03 line 1063
+Tarnwell Fell 8kW,SCOPs,38,4.65,MCS HP9031/03 line 1063
+Tarnwell Fell 8kW,SCOPs,39,4.58,MCS HP9031/03 line 1063
+Tarnwell Fell 8kW,SCOPs,40,4.51,MCS HP9031/03 line 1063
+Tarnwell Fell 8kW,SCOPs,41,4.45,MCS HP9031/03 line 1063
+Tarnwell Fell 8kW,SCOPs,42,4.38,MCS HP9031/03 line 1063
+Tarnwell Fell 8kW,SCOPs,43,4.32,MCS HP9031/03 line 1063
+Tarnwell Fell 8kW,SCOPs,44,4.25,MCS HP9031/03 line 1063
+Tarnwell Fell 8kW,SCOPs,45,4.19,MCS HP9031/03 line 1063
+Tarnwell Fell 8kW,SCOPs,46,4.13,MCS HP9031/03 line 1063
+Tarnwell Fell 8kW,SCOPs,47,4.07,MCS HP9031/03 line 1063
+Tarnwell Fell 8kW,SCOPs,48,4.00,MCS HP9031/03 line 1063
+Tarnwell Fell 8kW,SCOPs,49,3.94,MCS HP9031/03 line 1063
+Tarnwell Fell 8kW,SCOPs,50,3.88,MCS HP9031/03 line 1063
+Tarnwell Fell 8kW,SCOPs,51,3.83,MCS HP9031/03 line 1063
+Tarnwell Fell 8kW,SCOPs,52,3.77,MCS HP9031/03 line 1063
+Tarnwell Fell 8kW,SCOPs,53,3.72,MCS HP9031/03 line 1063
+Tarnwell Fell 8kW,SCOPs,54,3.66,MCS HP9031/03 line 1063
+Tarnwell Fell 8kW,SCOPs,55,3.61,MCS HP9031/03 line 1063
+Tarnwell Fell 8kW,Capacity,flow 35 / outdoor -5,7.9,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 35 / outdoor -5 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 35 / outdoor -3,8.2,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 35 / outdoor -3 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 35 / outdoor 0,8.6,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 35 / outdoor 0 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 35 / outdoor 2,8.8,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 35 / outdoor 2 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 40 / outdoor -5,7.7,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 40 / outdoor -5 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 40 / outdoor -3,8.0,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 40 / outdoor -3 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 40 / outdoor 0,8.3,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 40 / outdoor 0 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 40 / outdoor 2,8.6,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 40 / outdoor 2 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 45 / outdoor -5,7.5,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 45 / outdoor -5 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 45 / outdoor -3,7.8,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 45 / outdoor -3 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 45 / outdoor 0,8.1,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 45 / outdoor 0 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 45 / outdoor 2,8.4,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 45 / outdoor 2 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 50 / outdoor -5,7.3,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 50 / outdoor -5 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 50 / outdoor -3,7.5,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 50 / outdoor -3 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 50 / outdoor 0,7.9,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 50 / outdoor 0 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 50 / outdoor 2,8.1,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 50 / outdoor 2 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 55 / outdoor -5,7.0,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 55 / outdoor -5 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 55 / outdoor -3,7.3,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 55 / outdoor -3 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 55 / outdoor 0,7.6,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 55 / outdoor 0 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 55 / outdoor 2,7.8,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 8kW,Capacity,flow 55 / outdoor 2 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,meta data,brand,Tarnwell,config
+Tarnwell Fell 10kW,meta data,range,Fell,product name 'Fell 10' (tarnwell_product_specs.csv line 5)
+Tarnwell Fell 10kW,meta data,name,Tarnwell Fell 10kW,built: brand + range + rated capacity
+Tarnwell Fell 10kW,meta data,model number,TWM-10-R290,specs/PDF model numbers; MCS line 913 reads 'TWM 10 R290'
+Tarnwell Fell 10kW,meta data,mcs certificate numbers,HP9031/04,MCS export line 913
+Tarnwell Fell 10kW,meta data,height mm,850,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,meta data,width mm,1150,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,meta data,depth mm,440,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,meta data,weight kg,95,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,meta data,erp sound power level dB A,62,TW-DS-FELL-0810-UK_0325.pdf p1
+Tarnwell Fell 10kW,meta data,refrigerant type,R290,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,meta data,refrigerant quantity kg,0.8,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,meta data,rated capacity kW,10,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,meta data,minimum water content litres,30,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,meta data,nominal flow rate l per min,28.7,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,meta data,connection size,"G 1"" male",TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,meta data,integral expansion vessel capacity,None (fit one to suit the system),TW-IM-FELL-UK_issue4.pdf p3
+Tarnwell Fell 10kW,meta data,breaker needed,25A Type C MCB,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,meta data,min isolator rating,32A,TW-IM-FELL-UK_issue4.pdf p3
+Tarnwell Fell 10kW,meta data,Phase,1 PH,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,meta data,acceptable antifreeze,None - anti-freeze valves; do not fill with glycol,TW-IM-FELL-UK_issue4.pdf p3
+Tarnwell Fell 10kW,meta data,warranty,5 years standard - 7 years with a Tarnwell Partner,TW-DS-FELL-0810-UK_0325.pdf p1
+Tarnwell Fell 10kW,SCOPs,35,4.75,MCS HP9031/04 line 913
+Tarnwell Fell 10kW,SCOPs,36,4.68,MCS HP9031/04 line 913
+Tarnwell Fell 10kW,SCOPs,37,4.61,MCS HP9031/04 line 913
+Tarnwell Fell 10kW,SCOPs,38,4.55,MCS HP9031/04 line 913
+Tarnwell Fell 10kW,SCOPs,39,4.48,MCS HP9031/04 line 913
+Tarnwell Fell 10kW,SCOPs,40,4.41,MCS HP9031/04 line 913
+Tarnwell Fell 10kW,SCOPs,41,4.35,MCS HP9031/04 line 913
+Tarnwell Fell 10kW,SCOPs,42,4.29,MCS HP9031/04 line 913
+Tarnwell Fell 10kW,SCOPs,43,4.22,MCS HP9031/04 line 913
+Tarnwell Fell 10kW,SCOPs,44,4.16,MCS HP9031/04 line 913
+Tarnwell Fell 10kW,SCOPs,45,4.10,MCS HP9031/04 line 913
+Tarnwell Fell 10kW,SCOPs,46,4.04,MCS HP9031/04 line 913
+Tarnwell Fell 10kW,SCOPs,47,3.98,MCS HP9031/04 line 913
+Tarnwell Fell 10kW,SCOPs,48,3.93,MCS HP9031/04 line 913
+Tarnwell Fell 10kW,SCOPs,49,3.87,MCS HP9031/04 line 913
+Tarnwell Fell 10kW,SCOPs,50,3.81,MCS HP9031/04 line 913
+Tarnwell Fell 10kW,SCOPs,51,3.76,MCS HP9031/04 line 913
+Tarnwell Fell 10kW,SCOPs,52,3.71,MCS HP9031/04 line 913
+Tarnwell Fell 10kW,SCOPs,53,3.65,MCS HP9031/04 line 913
+Tarnwell Fell 10kW,SCOPs,54,3.60,MCS HP9031/04 line 913
+Tarnwell Fell 10kW,SCOPs,55,3.55,MCS HP9031/04 line 913
+Tarnwell Fell 10kW,Capacity,flow 35 / outdoor -5,9.9,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 35 / outdoor -5 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 35 / outdoor -3,10.2,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 35 / outdoor -3 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 35 / outdoor 0,10.7,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 35 / outdoor 0 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 35 / outdoor 2,11.0,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 35 / outdoor 2 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 40 / outdoor -5,9.7,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 40 / outdoor -5 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 40 / outdoor -3,9.9,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 40 / outdoor -3 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 40 / outdoor 0,10.4,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 40 / outdoor 0 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 40 / outdoor 2,10.7,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 40 / outdoor 2 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 45 / outdoor -5,9.4,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 45 / outdoor -5 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 45 / outdoor -3,9.7,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 45 / outdoor -3 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 45 / outdoor 0,10.2,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 45 / outdoor 0 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 45 / outdoor 2,10.5,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 45 / outdoor 2 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 50 / outdoor -5,9.1,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 50 / outdoor -5 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 50 / outdoor -3,9.4,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 50 / outdoor -3 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 50 / outdoor 0,9.8,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 50 / outdoor 0 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 50 / outdoor 2,10.1,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 50 / outdoor 2 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 55 / outdoor -5,8.8,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 55 / outdoor -5 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 55 / outdoor -3,9.1,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 55 / outdoor -3 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 55 / outdoor 0,9.5,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 55 / outdoor 0 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 55 / outdoor 2,9.8,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 10kW,Capacity,flow 55 / outdoor 2 includes defrost,Yes,TW-DS-FELL-0810-UK_0325.pdf p2
+Tarnwell Fell 12kW,meta data,brand,Tarnwell,config
+Tarnwell Fell 12kW,meta data,range,Fell,product name 'Fell 12' (tarnwell_product_specs.csv line 6)
+Tarnwell Fell 12kW,meta data,name,Tarnwell Fell 12kW,built: brand + range + rated capacity
+Tarnwell Fell 12kW,meta data,model number,TWM-12-R290,specs/PDF model numbers; MCS line 730 reads 'TWM-12-R290'
+Tarnwell Fell 12kW,meta data,mcs certificate numbers,HP9031/05,MCS export line 730
+Tarnwell Fell 12kW,meta data,height mm,1050,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,meta data,width mm,1250,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,meta data,depth mm,460,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,meta data,weight kg,118,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,meta data,erp sound power level dB A,61,TW-DS-FELL-1214-UK_0325.pdf p1
+Tarnwell Fell 12kW,meta data,refrigerant type,R290,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,meta data,refrigerant quantity kg,1.2,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,meta data,rated capacity kW,12,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,meta data,minimum water content litres,45,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,meta data,nominal flow rate l per min,34.4,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,meta data,connection size,"G 1¼"" male",TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,meta data,integral expansion vessel capacity,None (fit one to suit the system),TW-IM-FELL-UK_issue4.pdf p3
+Tarnwell Fell 12kW,meta data,breaker needed,32A Type C MCB,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,meta data,min isolator rating,40A,TW-IM-FELL-UK_issue4.pdf p3
+Tarnwell Fell 12kW,meta data,Phase,1 PH,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,meta data,acceptable antifreeze,None - anti-freeze valves; do not fill with glycol,TW-IM-FELL-UK_issue4.pdf p3
+Tarnwell Fell 12kW,meta data,warranty,5 years standard - 7 years with a Tarnwell Partner,TW-DS-FELL-1214-UK_0325.pdf p1
+Tarnwell Fell 12kW,SCOPs,35,4.68,MCS HP9031/05 line 730
+Tarnwell Fell 12kW,SCOPs,36,4.61,MCS HP9031/05 line 730
+Tarnwell Fell 12kW,SCOPs,37,4.55,MCS HP9031/05 line 730
+Tarnwell Fell 12kW,SCOPs,38,4.48,MCS HP9031/05 line 730
+Tarnwell Fell 12kW,SCOPs,39,4.42,MCS HP9031/05 line 730
+Tarnwell Fell 12kW,SCOPs,40,4.35,MCS HP9031/05 line 730
+Tarnwell Fell 12kW,SCOPs,41,4.29,MCS HP9031/05 line 730
+Tarnwell Fell 12kW,SCOPs,42,4.23,MCS HP9031/05 line 730
+Tarnwell Fell 12kW,SCOPs,43,4.16,MCS HP9031/05 line 730
+Tarnwell Fell 12kW,SCOPs,44,4.10,MCS HP9031/05 line 730
+Tarnwell Fell 12kW,SCOPs,45,4.04,MCS HP9031/05 line 730
+Tarnwell Fell 12kW,SCOPs,46,3.98,MCS HP9031/05 line 730
+Tarnwell Fell 12kW,SCOPs,47,3.92,MCS HP9031/05 line 730
+Tarnwell Fell 12kW,SCOPs,48,3.87,MCS HP9031/05 line 730
+Tarnwell Fell 12kW,SCOPs,49,3.81,MCS HP9031/05 line 730
+Tarnwell Fell 12kW,SCOPs,50,3.75,MCS HP9031/05 line 730
+Tarnwell Fell 12kW,SCOPs,51,3.70,MCS HP9031/05 line 730
+Tarnwell Fell 12kW,SCOPs,52,3.65,MCS HP9031/05 line 730
+Tarnwell Fell 12kW,SCOPs,53,3.59,MCS HP9031/05 line 730
+Tarnwell Fell 12kW,SCOPs,54,3.54,MCS HP9031/05 line 730
+Tarnwell Fell 12kW,SCOPs,55,3.49,MCS HP9031/05 line 730
+Tarnwell Fell 12kW,Capacity,flow 35 / outdoor -5,11.9,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 35 / outdoor -5 includes defrost,Yes,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 35 / outdoor -3,12.2,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 35 / outdoor -3 includes defrost,Yes,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 35 / outdoor 0,12.8,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 35 / outdoor 0 includes defrost,Yes,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 35 / outdoor 2,13.2,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 35 / outdoor 2 includes defrost,Yes,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 40 / outdoor -5,11.6,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 40 / outdoor -5 includes defrost,Yes,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 40 / outdoor -3,11.9,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 40 / outdoor -3 includes defrost,Yes,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 40 / outdoor 0,12.5,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 40 / outdoor 0 includes defrost,Yes,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 40 / outdoor 2,12.9,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 40 / outdoor 2 includes defrost,Yes,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 45 / outdoor -5,11.3,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 45 / outdoor -5 includes defrost,Yes,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 45 / outdoor -3,11.6,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 45 / outdoor -3 includes defrost,Yes,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 45 / outdoor 0,12.2,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 45 / outdoor 0 includes defrost,Yes,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 45 / outdoor 2,12.5,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 45 / outdoor 2 includes defrost,Yes,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 50 / outdoor -5,10.9,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 50 / outdoor -5 includes defrost,Yes,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 50 / outdoor -3,11.3,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 50 / outdoor -3 includes defrost,Yes,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 50 / outdoor 0,11.8,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 50 / outdoor 0 includes defrost,Yes,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 50 / outdoor 2,12.1,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 50 / outdoor 2 includes defrost,Yes,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 55 / outdoor -5,10.6,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 55 / outdoor -5 includes defrost,Yes,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 55 / outdoor -3,10.9,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 55 / outdoor -3 includes defrost,Yes,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 55 / outdoor 0,11.4,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 55 / outdoor 0 includes defrost,Yes,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 55 / outdoor 2,11.7,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell 12kW,Capacity,flow 55 / outdoor 2 includes defrost,Yes,TW-DS-FELL-1214-UK_0325.pdf p2
+Tarnwell Fell Classic 5kW,meta data,brand,Tarnwell,config
+Tarnwell Fell Classic 5kW,meta data,range,Fell Classic,product name 'Fell Classic 5' (tarnwell_product_specs.csv line 9)
+Tarnwell Fell Classic 5kW,meta data,name,Tarnwell Fell Classic 5kW,built: brand + range + rated capacity
+Tarnwell Fell Classic 5kW,meta data,model number,TWC-05-R32,specs/PDF model numbers; MCS line 859 reads 'Fell Classic 5'
+Tarnwell Fell Classic 5kW,meta data,mcs certificate numbers,HP9031/11,MCS export line 859
+Tarnwell Fell Classic 5kW,meta data,height mm,700,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 5kW,meta data,width mm,980,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 5kW,meta data,depth mm,400,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 5kW,meta data,weight kg,64,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 5kW,meta data,erp sound power level dB A,57,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 5kW,meta data,refrigerant type,R32,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 5kW,meta data,refrigerant quantity kg,1.1,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 5kW,meta data,rated capacity kW,5,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 5kW,meta data,minimum water content litres,25,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 5kW,meta data,nominal flow rate l per min,14.33,FellClassic_TD_0924.pdf p1 (0.86 m3/h converted)
+Tarnwell Fell Classic 5kW,meta data,connection size,"G 1"" male",FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 5kW,meta data,typical primary pipework size mm,22,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 5kW,meta data,integral expansion vessel capacity,6 litres,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 5kW,meta data,breaker needed,16A Type C MCB,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 5kW,meta data,Phase,1 PH,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 5kW,meta data,acceptable antifreeze,"Propylene glycol up to 30%, or anti-freeze valves",FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,meta data,warranty,5 years standard - 7 years with a Tarnwell Partner,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 5kW,meta data,coastal location restriction,Not suitable for sites within 1 km of the sea,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 5kW,SCOPs,35,4.35,MCS HP9031/11 line 859
+Tarnwell Fell Classic 5kW,SCOPs,36,4.28,MCS HP9031/11 line 859
+Tarnwell Fell Classic 5kW,SCOPs,37,4.21,MCS HP9031/11 line 859
+Tarnwell Fell Classic 5kW,SCOPs,38,4.15,MCS HP9031/11 line 859
+Tarnwell Fell Classic 5kW,SCOPs,39,4.08,MCS HP9031/11 line 859
+Tarnwell Fell Classic 5kW,SCOPs,40,4.01,MCS HP9031/11 line 859
+Tarnwell Fell Classic 5kW,SCOPs,41,3.95,MCS HP9031/11 line 859
+Tarnwell Fell Classic 5kW,SCOPs,42,3.88,MCS HP9031/11 line 859
+Tarnwell Fell Classic 5kW,SCOPs,43,3.82,MCS HP9031/11 line 859
+Tarnwell Fell Classic 5kW,SCOPs,44,3.75,MCS HP9031/11 line 859
+Tarnwell Fell Classic 5kW,SCOPs,45,3.69,MCS HP9031/11 line 859
+Tarnwell Fell Classic 5kW,SCOPs,46,3.63,MCS HP9031/11 line 859
+Tarnwell Fell Classic 5kW,SCOPs,47,3.57,MCS HP9031/11 line 859
+Tarnwell Fell Classic 5kW,SCOPs,48,3.51,MCS HP9031/11 line 859
+Tarnwell Fell Classic 5kW,SCOPs,49,3.45,MCS HP9031/11 line 859
+Tarnwell Fell Classic 5kW,SCOPs,50,3.39,MCS HP9031/11 line 859
+Tarnwell Fell Classic 5kW,SCOPs,51,3.34,MCS HP9031/11 line 859
+Tarnwell Fell Classic 5kW,SCOPs,52,3.28,MCS HP9031/11 line 859
+Tarnwell Fell Classic 5kW,SCOPs,53,3.23,MCS HP9031/11 line 859
+Tarnwell Fell Classic 5kW,SCOPs,54,3.17,MCS HP9031/11 line 859
+Tarnwell Fell Classic 5kW,SCOPs,55,3.12,MCS HP9031/11 line 859
+Tarnwell Fell Classic 5kW,Capacity,flow 35 / outdoor -5,4.9,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 35 / outdoor -5 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 35 / outdoor -3,5.0,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 35 / outdoor -3 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 35 / outdoor 0,5.2,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 35 / outdoor 0 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 35 / outdoor 2,5.4,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 35 / outdoor 2 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 40 / outdoor -5,4.7,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 40 / outdoor -5 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 40 / outdoor -3,4.9,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 40 / outdoor -3 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 40 / outdoor 0,5.1,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 40 / outdoor 0 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 40 / outdoor 2,5.3,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 40 / outdoor 2 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 45 / outdoor -5,4.6,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 45 / outdoor -5 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 45 / outdoor -3,4.7,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 45 / outdoor -3 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 45 / outdoor 0,5.0,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 45 / outdoor 0 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 45 / outdoor 2,5.1,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 45 / outdoor 2 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 50 / outdoor -5,4.5,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 50 / outdoor -5 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 50 / outdoor -3,4.6,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 50 / outdoor -3 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 50 / outdoor 0,4.8,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 50 / outdoor 0 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 50 / outdoor 2,5.0,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 50 / outdoor 2 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 55 / outdoor -5,4.3,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 55 / outdoor -5 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 55 / outdoor -3,4.4,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 55 / outdoor -3 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 55 / outdoor 0,4.7,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 55 / outdoor 0 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 55 / outdoor 2,4.8,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 5kW,Capacity,flow 55 / outdoor 2 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,meta data,brand,Tarnwell,config
+Tarnwell Fell Classic 7kW,meta data,range,Fell Classic,product name 'Fell Classic 7' (tarnwell_product_specs.csv line 10)
+Tarnwell Fell Classic 7kW,meta data,name,Tarnwell Fell Classic 7kW,built: brand + range + rated capacity
+Tarnwell Fell Classic 7kW,meta data,model number,TWC-07-R32,specs/PDF model numbers; MCS line 1814 reads 'Fell Classic 7'
+Tarnwell Fell Classic 7kW,meta data,mcs certificate numbers,HP9031/12,MCS export line 1814
+Tarnwell Fell Classic 7kW,meta data,height mm,700,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 7kW,meta data,width mm,980,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 7kW,meta data,depth mm,400,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 7kW,meta data,weight kg,66,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 7kW,meta data,erp sound power level dB A,58,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 7kW,meta data,refrigerant type,R32,tarnwell_product_specs.csv line 10
+Tarnwell Fell Classic 7kW,meta data,refrigerant quantity kg,1.1,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 7kW,meta data,rated capacity kW,7,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 7kW,meta data,minimum water content litres,35,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 7kW,meta data,nominal flow rate l per min,20.17,FellClassic_TD_0924.pdf p1 (1.21 m3/h converted)
+Tarnwell Fell Classic 7kW,meta data,connection size,"G 1"" male",FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 7kW,meta data,integral expansion vessel capacity,6 litres,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 7kW,meta data,breaker needed,20A Type C MCB,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 7kW,meta data,Phase,1 PH,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 7kW,meta data,acceptable antifreeze,"Propylene glycol up to 30%, or anti-freeze valves",FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,meta data,warranty,5 years standard - 7 years with a Tarnwell Partner,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 7kW,meta data,coastal location restriction,Not suitable for sites within 1 km of the sea,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 7kW,SCOPs,35,4.41,MCS HP9031/12 line 1814
+Tarnwell Fell Classic 7kW,SCOPs,36,4.34,MCS HP9031/12 line 1814
+Tarnwell Fell Classic 7kW,SCOPs,37,4.27,MCS HP9031/12 line 1814
+Tarnwell Fell Classic 7kW,SCOPs,38,4.21,MCS HP9031/12 line 1814
+Tarnwell Fell Classic 7kW,SCOPs,39,4.14,MCS HP9031/12 line 1814
+Tarnwell Fell Classic 7kW,SCOPs,40,4.07,MCS HP9031/12 line 1814
+Tarnwell Fell Classic 7kW,SCOPs,41,4.01,MCS HP9031/12 line 1814
+Tarnwell Fell Classic 7kW,SCOPs,42,3.94,MCS HP9031/12 line 1814
+Tarnwell Fell Classic 7kW,SCOPs,43,3.88,MCS HP9031/12 line 1814
+Tarnwell Fell Classic 7kW,SCOPs,44,3.81,MCS HP9031/12 line 1814
+Tarnwell Fell Classic 7kW,SCOPs,45,3.75,MCS HP9031/12 line 1814
+Tarnwell Fell Classic 7kW,SCOPs,46,3.69,MCS HP9031/12 line 1814
+Tarnwell Fell Classic 7kW,SCOPs,47,3.63,MCS HP9031/12 line 1814
+Tarnwell Fell Classic 7kW,SCOPs,48,3.57,MCS HP9031/12 line 1814
+Tarnwell Fell Classic 7kW,SCOPs,49,3.51,MCS HP9031/12 line 1814
+Tarnwell Fell Classic 7kW,SCOPs,50,3.45,MCS HP9031/12 line 1814
+Tarnwell Fell Classic 7kW,SCOPs,51,3.40,MCS HP9031/12 line 1814
+Tarnwell Fell Classic 7kW,SCOPs,52,3.34,MCS HP9031/12 line 1814
+Tarnwell Fell Classic 7kW,SCOPs,53,3.29,MCS HP9031/12 line 1814
+Tarnwell Fell Classic 7kW,SCOPs,54,3.23,MCS HP9031/12 line 1814
+Tarnwell Fell Classic 7kW,SCOPs,55,3.18,MCS HP9031/12 line 1814
+Tarnwell Fell Classic 7kW,Capacity,flow 35 / outdoor -5,6.8,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 35 / outdoor -5 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 35 / outdoor -3,7.0,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 35 / outdoor -3 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 35 / outdoor 0,7.3,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 35 / outdoor 0 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 35 / outdoor 2,7.5,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 35 / outdoor 2 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 40 / outdoor -5,6.6,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 40 / outdoor -5 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 40 / outdoor -3,6.8,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 40 / outdoor -3 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 40 / outdoor 0,7.2,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 40 / outdoor 0 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 40 / outdoor 2,7.4,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 40 / outdoor 2 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 45 / outdoor -5,6.5,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 45 / outdoor -5 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 45 / outdoor -3,6.6,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 45 / outdoor -3 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 45 / outdoor 0,7.0,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 45 / outdoor 0 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 45 / outdoor 2,7.2,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 45 / outdoor 2 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 50 / outdoor -5,6.2,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 50 / outdoor -5 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 50 / outdoor -3,6.4,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 50 / outdoor -3 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 50 / outdoor 0,6.8,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 50 / outdoor 0 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 50 / outdoor 2,6.9,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 50 / outdoor 2 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 55 / outdoor -5,6.0,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 55 / outdoor -5 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 55 / outdoor -3,6.2,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 55 / outdoor -3 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 55 / outdoor 0,6.5,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 55 / outdoor 0 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 55 / outdoor 2,6.7,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 7kW,Capacity,flow 55 / outdoor 2 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,meta data,brand,Tarnwell,config
+Tarnwell Fell Classic 9kW,meta data,range,Fell Classic,product name 'Fell Classic 9' (tarnwell_product_specs.csv line 11)
+Tarnwell Fell Classic 9kW,meta data,name,Tarnwell Fell Classic 9kW,built: brand + range + rated capacity
+Tarnwell Fell Classic 9kW,meta data,model number,TWC-09-R32,specs/PDF model numbers; MCS line 1734 reads 'TWC-09-R32'
+Tarnwell Fell Classic 9kW,meta data,mcs certificate numbers,HP9031/13,MCS export line 1734
+Tarnwell Fell Classic 9kW,meta data,height mm,860,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 9kW,meta data,width mm,1080,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 9kW,meta data,depth mm,420,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 9kW,meta data,weight kg,84,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 9kW,meta data,erp sound power level dB A,60,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 9kW,meta data,refrigerant type,R32,tarnwell_product_specs.csv line 11
+Tarnwell Fell Classic 9kW,meta data,refrigerant quantity kg,1.6,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 9kW,meta data,rated capacity kW,9,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 9kW,meta data,minimum water content litres,45,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 9kW,meta data,nominal flow rate l per min,25.83,FellClassic_TD_0924.pdf p1 (1.55 m3/h converted)
+Tarnwell Fell Classic 9kW,meta data,connection size,"G 1"" male",FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 9kW,meta data,typical primary pipework size mm,28,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 9kW,meta data,integral expansion vessel capacity,6 litres,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 9kW,meta data,breaker needed,25A Type C MCB,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 9kW,meta data,Phase,1 PH,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 9kW,meta data,acceptable antifreeze,"Propylene glycol up to 30%, or anti-freeze valves",FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,meta data,warranty,5 years standard - 7 years with a Tarnwell Partner,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 9kW,meta data,coastal location restriction,Not suitable for sites within 1 km of the sea,FellClassic_TD_0924.pdf p1
+Tarnwell Fell Classic 9kW,SCOPs,35,4.38,MCS HP9031/13 line 1734
+Tarnwell Fell Classic 9kW,SCOPs,36,4.31,MCS HP9031/13 line 1734
+Tarnwell Fell Classic 9kW,SCOPs,37,4.24,MCS HP9031/13 line 1734
+Tarnwell Fell Classic 9kW,SCOPs,38,4.18,MCS HP9031/13 line 1734
+Tarnwell Fell Classic 9kW,SCOPs,39,4.11,MCS HP9031/13 line 1734
+Tarnwell Fell Classic 9kW,SCOPs,40,4.04,MCS HP9031/13 line 1734
+Tarnwell Fell Classic 9kW,SCOPs,41,3.98,MCS HP9031/13 line 1734
+Tarnwell Fell Classic 9kW,SCOPs,42,3.91,MCS HP9031/13 line 1734
+Tarnwell Fell Classic 9kW,SCOPs,43,3.85,MCS HP9031/13 line 1734
+Tarnwell Fell Classic 9kW,SCOPs,44,3.78,MCS HP9031/13 line 1734
+Tarnwell Fell Classic 9kW,SCOPs,45,3.72,MCS HP9031/13 line 1734
+Tarnwell Fell Classic 9kW,SCOPs,46,3.66,MCS HP9031/13 line 1734
+Tarnwell Fell Classic 9kW,SCOPs,47,3.60,MCS HP9031/13 line 1734
+Tarnwell Fell Classic 9kW,SCOPs,48,3.54,MCS HP9031/13 line 1734
+Tarnwell Fell Classic 9kW,SCOPs,49,3.48,MCS HP9031/13 line 1734
+Tarnwell Fell Classic 9kW,SCOPs,50,3.42,MCS HP9031/13 line 1734
+Tarnwell Fell Classic 9kW,SCOPs,51,3.37,MCS HP9031/13 line 1734
+Tarnwell Fell Classic 9kW,SCOPs,52,3.31,MCS HP9031/13 line 1734
+Tarnwell Fell Classic 9kW,SCOPs,53,3.26,MCS HP9031/13 line 1734
+Tarnwell Fell Classic 9kW,SCOPs,54,3.20,MCS HP9031/13 line 1734
+Tarnwell Fell Classic 9kW,SCOPs,55,3.15,MCS HP9031/13 line 1734
+Tarnwell Fell Classic 9kW,Capacity,flow 35 / outdoor -5,8.7,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 35 / outdoor -5 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 35 / outdoor -3,9.0,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 35 / outdoor -3 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 35 / outdoor 0,9.4,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 35 / outdoor 0 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 35 / outdoor 2,9.7,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 35 / outdoor 2 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 40 / outdoor -5,8.5,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 40 / outdoor -5 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 40 / outdoor -3,8.8,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 40 / outdoor -3 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 40 / outdoor 0,9.2,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 40 / outdoor 0 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 40 / outdoor 2,9.5,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 40 / outdoor 2 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 45 / outdoor -5,8.3,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 45 / outdoor -5 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 45 / outdoor -3,8.5,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 45 / outdoor -3 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 45 / outdoor 0,9.0,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 45 / outdoor 0 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 45 / outdoor 2,9.2,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 45 / outdoor 2 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 50 / outdoor -5,8.0,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 50 / outdoor -5 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 50 / outdoor -3,8.3,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 50 / outdoor -3 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 50 / outdoor 0,8.7,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 50 / outdoor 0 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 50 / outdoor 2,8.9,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 50 / outdoor 2 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 55 / outdoor -5,7.8,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 55 / outdoor -5 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 55 / outdoor -3,8.0,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 55 / outdoor -3 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 55 / outdoor 0,8.4,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 55 / outdoor 0 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 55 / outdoor 2,8.6,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Classic 9kW,Capacity,flow 55 / outdoor 2 includes defrost,No,FellClassic_TD_0924.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,meta data,brand,Tarnwell,config
+Tarnwell Fell Split 6kW + TWS-I-CY,meta data,range,Fell Split,product name 'Fell Split 6 outdoor' (tarnwell_product_specs.csv line 13)
+Tarnwell Fell Split 6kW + TWS-I-CY,meta data,name,Tarnwell Fell Split 6kW + TWS-I-CY,built: brand + range + rated capacity
+Tarnwell Fell Split 6kW + TWS-I-CY,meta data,model number,TWS-O06-R32 + TWS-I-CY,specs/PDF model numbers; MCS line 1429 reads 'TWSO06R32 + TWSICY'
+Tarnwell Fell Split 6kW + TWS-I-CY,meta data,mcs certificate numbers,HP9031/16,MCS export line 1429
+Tarnwell Fell Split 6kW + TWS-I-CY,meta data,height mm,680,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 6kW + TWS-I-CY,meta data,width mm,900,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 6kW + TWS-I-CY,meta data,depth mm,360,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 6kW + TWS-I-CY,meta data,weight kg,52,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 6kW + TWS-I-CY,meta data,erp sound power level dB A,56,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 6kW + TWS-I-CY,meta data,refrigerant type,R32,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 6kW + TWS-I-CY,meta data,refrigerant quantity kg,1.1,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 6kW + TWS-I-CY,meta data,rated capacity kW,6,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 6kW + TWS-I-CY,meta data,connection size,"1"" flat face",TW-PI-SPLIT-CY-02.pdf p1 (indoor unit)
+Tarnwell Fell Split 6kW + TWS-I-CY,meta data,breaker needed,16A Type C MCB,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 6kW + TWS-I-CY,meta data,Phase,1 PH,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 6kW + TWS-I-CY,SCOPs,35,4.42,MCS HP9031/16 line 1429
+Tarnwell Fell Split 6kW + TWS-I-CY,SCOPs,36,4.35,MCS HP9031/16 line 1429
+Tarnwell Fell Split 6kW + TWS-I-CY,SCOPs,37,4.28,MCS HP9031/16 line 1429
+Tarnwell Fell Split 6kW + TWS-I-CY,SCOPs,38,4.21,MCS HP9031/16 line 1429
+Tarnwell Fell Split 6kW + TWS-I-CY,SCOPs,39,4.14,MCS HP9031/16 line 1429
+Tarnwell Fell Split 6kW + TWS-I-CY,SCOPs,40,4.07,MCS HP9031/16 line 1429
+Tarnwell Fell Split 6kW + TWS-I-CY,SCOPs,41,4.01,MCS HP9031/16 line 1429
+Tarnwell Fell Split 6kW + TWS-I-CY,SCOPs,42,3.94,MCS HP9031/16 line 1429
+Tarnwell Fell Split 6kW + TWS-I-CY,SCOPs,43,3.88,MCS HP9031/16 line 1429
+Tarnwell Fell Split 6kW + TWS-I-CY,SCOPs,44,3.81,MCS HP9031/16 line 1429
+Tarnwell Fell Split 6kW + TWS-I-CY,SCOPs,45,3.75,MCS HP9031/16 line 1429
+Tarnwell Fell Split 6kW + TWS-I-CY,SCOPs,46,3.69,MCS HP9031/16 line 1429
+Tarnwell Fell Split 6kW + TWS-I-CY,SCOPs,47,3.63,MCS HP9031/16 line 1429
+Tarnwell Fell Split 6kW + TWS-I-CY,SCOPs,48,3.57,MCS HP9031/16 line 1429
+Tarnwell Fell Split 6kW + TWS-I-CY,SCOPs,49,3.51,MCS HP9031/16 line 1429
+Tarnwell Fell Split 6kW + TWS-I-CY,SCOPs,50,3.45,MCS HP9031/16 line 1429
+Tarnwell Fell Split 6kW + TWS-I-CY,SCOPs,51,3.40,MCS HP9031/16 line 1429
+Tarnwell Fell Split 6kW + TWS-I-CY,SCOPs,52,3.34,MCS HP9031/16 line 1429
+Tarnwell Fell Split 6kW + TWS-I-CY,SCOPs,53,3.29,MCS HP9031/16 line 1429
+Tarnwell Fell Split 6kW + TWS-I-CY,SCOPs,54,3.23,MCS HP9031/16 line 1429
+Tarnwell Fell Split 6kW + TWS-I-CY,SCOPs,55,3.18,MCS HP9031/16 line 1429
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 35 / outdoor -5,5.7,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 35 / outdoor -5 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 35 / outdoor -3,5.9,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 35 / outdoor -3 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 35 / outdoor 0,6.2,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 35 / outdoor 0 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 35 / outdoor 2,6.3,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 35 / outdoor 2 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 40 / outdoor -5,5.6,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 40 / outdoor -5 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 40 / outdoor -3,5.7,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 40 / outdoor -3 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 40 / outdoor 0,6.0,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 40 / outdoor 0 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 40 / outdoor 2,6.2,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 40 / outdoor 2 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 45 / outdoor -5,5.4,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 45 / outdoor -5 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 45 / outdoor -3,5.6,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 45 / outdoor -3 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 45 / outdoor 0,5.9,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 45 / outdoor 0 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 45 / outdoor 2,6.0,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 45 / outdoor 2 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 50 / outdoor -5,5.2,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 50 / outdoor -5 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 50 / outdoor -3,5.4,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 50 / outdoor -3 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 50 / outdoor 0,5.7,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 50 / outdoor 0 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 50 / outdoor 2,5.8,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 50 / outdoor 2 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 55 / outdoor -5,5.1,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 55 / outdoor -5 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 55 / outdoor -3,5.2,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 55 / outdoor -3 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 55 / outdoor 0,5.5,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 55 / outdoor 0 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 55 / outdoor 2,5.6,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-CY,Capacity,flow 55 / outdoor 2 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,meta data,brand,Tarnwell,config
+Tarnwell Fell Split 6kW + TWS-I-WM,meta data,range,Fell Split,product name 'Fell Split 6 outdoor' (tarnwell_product_specs.csv line 13)
+Tarnwell Fell Split 6kW + TWS-I-WM,meta data,name,Tarnwell Fell Split 6kW + TWS-I-WM,built: brand + range + rated capacity
+Tarnwell Fell Split 6kW + TWS-I-WM,meta data,model number,TWS-O06-R32 + TWS-I-WM,specs/PDF model numbers; MCS line 1874 reads 'TWS-O06-R32 / TWS-I-WM'
+Tarnwell Fell Split 6kW + TWS-I-WM,meta data,mcs certificate numbers,HP9031/15,MCS export line 1874
+Tarnwell Fell Split 6kW + TWS-I-WM,meta data,height mm,680,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 6kW + TWS-I-WM,meta data,width mm,900,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 6kW + TWS-I-WM,meta data,depth mm,360,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 6kW + TWS-I-WM,meta data,weight kg,52,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 6kW + TWS-I-WM,meta data,erp sound power level dB A,56,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 6kW + TWS-I-WM,meta data,refrigerant type,R32,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 6kW + TWS-I-WM,meta data,refrigerant quantity kg,1.1,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 6kW + TWS-I-WM,meta data,rated capacity kW,6,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 6kW + TWS-I-WM,meta data,connection size,"1"" flat face",TW-PI-SPLIT-WM-02.pdf p1 (indoor unit)
+Tarnwell Fell Split 6kW + TWS-I-WM,meta data,integral expansion vessel capacity,10 litres,TW-PI-SPLIT-WM-02.pdf p1 (indoor unit)
+Tarnwell Fell Split 6kW + TWS-I-WM,meta data,breaker needed,16A Type C MCB,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 6kW + TWS-I-WM,meta data,Phase,1 PH,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 6kW + TWS-I-WM,SCOPs,35,4.45,MCS HP9031/15 line 1874
+Tarnwell Fell Split 6kW + TWS-I-WM,SCOPs,36,4.38,MCS HP9031/15 line 1874
+Tarnwell Fell Split 6kW + TWS-I-WM,SCOPs,37,4.31,MCS HP9031/15 line 1874
+Tarnwell Fell Split 6kW + TWS-I-WM,SCOPs,38,4.24,MCS HP9031/15 line 1874
+Tarnwell Fell Split 6kW + TWS-I-WM,SCOPs,39,4.17,MCS HP9031/15 line 1874
+Tarnwell Fell Split 6kW + TWS-I-WM,SCOPs,40,4.10,MCS HP9031/15 line 1874
+Tarnwell Fell Split 6kW + TWS-I-WM,SCOPs,41,4.04,MCS HP9031/15 line 1874
+Tarnwell Fell Split 6kW + TWS-I-WM,SCOPs,42,3.97,MCS HP9031/15 line 1874
+Tarnwell Fell Split 6kW + TWS-I-WM,SCOPs,43,3.91,MCS HP9031/15 line 1874
+Tarnwell Fell Split 6kW + TWS-I-WM,SCOPs,44,3.84,MCS HP9031/15 line 1874
+Tarnwell Fell Split 6kW + TWS-I-WM,SCOPs,45,3.78,MCS HP9031/15 line 1874
+Tarnwell Fell Split 6kW + TWS-I-WM,SCOPs,46,3.72,MCS HP9031/15 line 1874
+Tarnwell Fell Split 6kW + TWS-I-WM,SCOPs,47,3.66,MCS HP9031/15 line 1874
+Tarnwell Fell Split 6kW + TWS-I-WM,SCOPs,48,3.60,MCS HP9031/15 line 1874
+Tarnwell Fell Split 6kW + TWS-I-WM,SCOPs,49,3.54,MCS HP9031/15 line 1874
+Tarnwell Fell Split 6kW + TWS-I-WM,SCOPs,50,3.48,MCS HP9031/15 line 1874
+Tarnwell Fell Split 6kW + TWS-I-WM,SCOPs,51,3.42,MCS HP9031/15 line 1874
+Tarnwell Fell Split 6kW + TWS-I-WM,SCOPs,52,3.37,MCS HP9031/15 line 1874
+Tarnwell Fell Split 6kW + TWS-I-WM,SCOPs,53,3.31,MCS HP9031/15 line 1874
+Tarnwell Fell Split 6kW + TWS-I-WM,SCOPs,54,3.26,MCS HP9031/15 line 1874
+Tarnwell Fell Split 6kW + TWS-I-WM,SCOPs,55,3.20,MCS HP9031/15 line 1874
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 35 / outdoor -5,5.7,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 35 / outdoor -5 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 35 / outdoor -3,5.9,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 35 / outdoor -3 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 35 / outdoor 0,6.2,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 35 / outdoor 0 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 35 / outdoor 2,6.3,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 35 / outdoor 2 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 40 / outdoor -5,5.6,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 40 / outdoor -5 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 40 / outdoor -3,5.7,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 40 / outdoor -3 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 40 / outdoor 0,6.0,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 40 / outdoor 0 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 40 / outdoor 2,6.2,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 40 / outdoor 2 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 45 / outdoor -5,5.4,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 45 / outdoor -5 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 45 / outdoor -3,5.6,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 45 / outdoor -3 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 45 / outdoor 0,5.9,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 45 / outdoor 0 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 45 / outdoor 2,6.0,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 45 / outdoor 2 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 50 / outdoor -5,5.2,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 50 / outdoor -5 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 50 / outdoor -3,5.4,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 50 / outdoor -3 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 50 / outdoor 0,5.7,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 50 / outdoor 0 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 50 / outdoor 2,5.8,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 50 / outdoor 2 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 55 / outdoor -5,5.1,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 55 / outdoor -5 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 55 / outdoor -3,5.2,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 55 / outdoor -3 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 55 / outdoor 0,5.5,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 55 / outdoor 0 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 55 / outdoor 2,5.6,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 6kW + TWS-I-WM,Capacity,flow 55 / outdoor 2 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,meta data,brand,Tarnwell,config
+Tarnwell Fell Split 8kW + TWS-I-CY,meta data,range,Fell Split,product name 'Fell Split 8 outdoor' (tarnwell_product_specs.csv line 15)
+Tarnwell Fell Split 8kW + TWS-I-CY,meta data,name,Tarnwell Fell Split 8kW + TWS-I-CY,built: brand + range + rated capacity
+Tarnwell Fell Split 8kW + TWS-I-CY,meta data,model number,TWS-O08-R32 + TWS-I-CY,specs/PDF model numbers; MCS line 1160 reads 'TWS-O08-R32 with TWS-I-CY'
+Tarnwell Fell Split 8kW + TWS-I-CY,meta data,mcs certificate numbers,HP9031/18,MCS export line 1160
+Tarnwell Fell Split 8kW + TWS-I-CY,meta data,height mm,680,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 8kW + TWS-I-CY,meta data,width mm,900,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 8kW + TWS-I-CY,meta data,depth mm,360,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 8kW + TWS-I-CY,meta data,weight kg,55,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 8kW + TWS-I-CY,meta data,erp sound power level dB A,58,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 8kW + TWS-I-CY,meta data,refrigerant type,R32,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 8kW + TWS-I-CY,meta data,refrigerant quantity kg,1.1,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 8kW + TWS-I-CY,meta data,rated capacity kW,8,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 8kW + TWS-I-CY,meta data,connection size,"1"" flat face",TW-PI-SPLIT-CY-02.pdf p1 (indoor unit)
+Tarnwell Fell Split 8kW + TWS-I-CY,meta data,breaker needed,20A Type C MCB,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 8kW + TWS-I-CY,meta data,Phase,1 PH,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 8kW + TWS-I-CY,SCOPs,35,4.47,MCS HP9031/18 line 1160
+Tarnwell Fell Split 8kW + TWS-I-CY,SCOPs,36,4.40,MCS HP9031/18 line 1160
+Tarnwell Fell Split 8kW + TWS-I-CY,SCOPs,37,4.33,MCS HP9031/18 line 1160
+Tarnwell Fell Split 8kW + TWS-I-CY,SCOPs,38,4.26,MCS HP9031/18 line 1160
+Tarnwell Fell Split 8kW + TWS-I-CY,SCOPs,39,4.19,MCS HP9031/18 line 1160
+Tarnwell Fell Split 8kW + TWS-I-CY,SCOPs,40,4.12,MCS HP9031/18 line 1160
+Tarnwell Fell Split 8kW + TWS-I-CY,SCOPs,41,4.05,MCS HP9031/18 line 1160
+Tarnwell Fell Split 8kW + TWS-I-CY,SCOPs,42,3.99,MCS HP9031/18 line 1160
+Tarnwell Fell Split 8kW + TWS-I-CY,SCOPs,43,3.92,MCS HP9031/18 line 1160
+Tarnwell Fell Split 8kW + TWS-I-CY,SCOPs,44,3.86,MCS HP9031/18 line 1160
+Tarnwell Fell Split 8kW + TWS-I-CY,SCOPs,45,3.79,MCS HP9031/18 line 1160
+Tarnwell Fell Split 8kW + TWS-I-CY,SCOPs,46,3.73,MCS HP9031/18 line 1160
+Tarnwell Fell Split 8kW + TWS-I-CY,SCOPs,47,3.67,MCS HP9031/18 line 1160
+Tarnwell Fell Split 8kW + TWS-I-CY,SCOPs,48,3.61,MCS HP9031/18 line 1160
+Tarnwell Fell Split 8kW + TWS-I-CY,SCOPs,49,3.55,MCS HP9031/18 line 1160
+Tarnwell Fell Split 8kW + TWS-I-CY,SCOPs,50,3.49,MCS HP9031/18 line 1160
+Tarnwell Fell Split 8kW + TWS-I-CY,SCOPs,51,3.43,MCS HP9031/18 line 1160
+Tarnwell Fell Split 8kW + TWS-I-CY,SCOPs,52,3.38,MCS HP9031/18 line 1160
+Tarnwell Fell Split 8kW + TWS-I-CY,SCOPs,53,3.32,MCS HP9031/18 line 1160
+Tarnwell Fell Split 8kW + TWS-I-CY,SCOPs,54,3.27,MCS HP9031/18 line 1160
+Tarnwell Fell Split 8kW + TWS-I-CY,SCOPs,55,3.21,MCS HP9031/18 line 1160
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 35 / outdoor -5,7.6,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 35 / outdoor -5 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 35 / outdoor -3,7.8,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 35 / outdoor -3 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 35 / outdoor 0,8.2,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 35 / outdoor 0 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 35 / outdoor 2,8.4,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 35 / outdoor 2 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 40 / outdoor -5,7.4,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 40 / outdoor -5 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 40 / outdoor -3,7.6,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 40 / outdoor -3 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 40 / outdoor 0,8.0,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 40 / outdoor 0 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 40 / outdoor 2,8.2,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 40 / outdoor 2 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 45 / outdoor -5,7.2,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 45 / outdoor -5 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 45 / outdoor -3,7.4,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 45 / outdoor -3 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 45 / outdoor 0,7.8,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 45 / outdoor 0 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 45 / outdoor 2,8.0,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 45 / outdoor 2 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 50 / outdoor -5,7.0,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 50 / outdoor -5 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 50 / outdoor -3,7.2,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 50 / outdoor -3 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 50 / outdoor 0,7.6,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 50 / outdoor 0 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 50 / outdoor 2,7.8,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 50 / outdoor 2 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 55 / outdoor -5,6.8,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 55 / outdoor -5 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 55 / outdoor -3,7.0,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 55 / outdoor -3 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 55 / outdoor 0,7.3,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 55 / outdoor 0 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 55 / outdoor 2,7.5,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-CY,Capacity,flow 55 / outdoor 2 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,meta data,brand,Tarnwell,config
+Tarnwell Fell Split 8kW + TWS-I-WM,meta data,range,Fell Split,product name 'Fell Split 8 outdoor' (tarnwell_product_specs.csv line 15)
+Tarnwell Fell Split 8kW + TWS-I-WM,meta data,name,Tarnwell Fell Split 8kW + TWS-I-WM,built: brand + range + rated capacity
+Tarnwell Fell Split 8kW + TWS-I-WM,meta data,model number,TWS-O08-R32 + TWS-I-WM,specs/PDF model numbers; MCS line 480 reads 'TWS-O08-R32/TWS-I-WM'
+Tarnwell Fell Split 8kW + TWS-I-WM,meta data,mcs certificate numbers,HP9031/17,MCS export line 480
+Tarnwell Fell Split 8kW + TWS-I-WM,meta data,height mm,680,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 8kW + TWS-I-WM,meta data,width mm,900,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 8kW + TWS-I-WM,meta data,depth mm,360,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 8kW + TWS-I-WM,meta data,weight kg,55,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 8kW + TWS-I-WM,meta data,erp sound power level dB A,58,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 8kW + TWS-I-WM,meta data,refrigerant type,R32,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 8kW + TWS-I-WM,meta data,refrigerant quantity kg,1.1,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 8kW + TWS-I-WM,meta data,rated capacity kW,8,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 8kW + TWS-I-WM,meta data,connection size,"1"" flat face",TW-PI-SPLIT-WM-02.pdf p1 (indoor unit)
+Tarnwell Fell Split 8kW + TWS-I-WM,meta data,integral expansion vessel capacity,10 litres,TW-PI-SPLIT-WM-02.pdf p1 (indoor unit)
+Tarnwell Fell Split 8kW + TWS-I-WM,meta data,breaker needed,20A Type C MCB,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 8kW + TWS-I-WM,meta data,Phase,1 PH,TW-PI-SPLIT-OUT-02.pdf p1
+Tarnwell Fell Split 8kW + TWS-I-WM,SCOPs,35,4.50,MCS HP9031/17 line 480
+Tarnwell Fell Split 8kW + TWS-I-WM,SCOPs,36,4.43,MCS HP9031/17 line 480
+Tarnwell Fell Split 8kW + TWS-I-WM,SCOPs,37,4.36,MCS HP9031/17 line 480
+Tarnwell Fell Split 8kW + TWS-I-WM,SCOPs,38,4.29,MCS HP9031/17 line 480
+Tarnwell Fell Split 8kW + TWS-I-WM,SCOPs,39,4.22,MCS HP9031/17 line 480
+Tarnwell Fell Split 8kW + TWS-I-WM,SCOPs,40,4.15,MCS HP9031/17 line 480
+Tarnwell Fell Split 8kW + TWS-I-WM,SCOPs,41,4.08,MCS HP9031/17 line 480
+Tarnwell Fell Split 8kW + TWS-I-WM,SCOPs,42,4.02,MCS HP9031/17 line 480
+Tarnwell Fell Split 8kW + TWS-I-WM,SCOPs,43,3.95,MCS HP9031/17 line 480
+Tarnwell Fell Split 8kW + TWS-I-WM,SCOPs,44,3.89,MCS HP9031/17 line 480
+Tarnwell Fell Split 8kW + TWS-I-WM,SCOPs,45,3.82,MCS HP9031/17 line 480
+Tarnwell Fell Split 8kW + TWS-I-WM,SCOPs,46,3.76,MCS HP9031/17 line 480
+Tarnwell Fell Split 8kW + TWS-I-WM,SCOPs,47,3.70,MCS HP9031/17 line 480
+Tarnwell Fell Split 8kW + TWS-I-WM,SCOPs,48,3.64,MCS HP9031/17 line 480
+Tarnwell Fell Split 8kW + TWS-I-WM,SCOPs,49,3.58,MCS HP9031/17 line 480
+Tarnwell Fell Split 8kW + TWS-I-WM,SCOPs,50,3.52,MCS HP9031/17 line 480
+Tarnwell Fell Split 8kW + TWS-I-WM,SCOPs,51,3.46,MCS HP9031/17 line 480
+Tarnwell Fell Split 8kW + TWS-I-WM,SCOPs,52,3.41,MCS HP9031/17 line 480
+Tarnwell Fell Split 8kW + TWS-I-WM,SCOPs,53,3.35,MCS HP9031/17 line 480
+Tarnwell Fell Split 8kW + TWS-I-WM,SCOPs,54,3.30,MCS HP9031/17 line 480
+Tarnwell Fell Split 8kW + TWS-I-WM,SCOPs,55,3.24,MCS HP9031/17 line 480
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 35 / outdoor -5,7.6,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 35 / outdoor -5 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 35 / outdoor -3,7.8,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 35 / outdoor -3 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 35 / outdoor 0,8.2,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 35 / outdoor 0 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 35 / outdoor 2,8.4,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 35 / outdoor 2 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 40 / outdoor -5,7.4,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 40 / outdoor -5 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 40 / outdoor -3,7.6,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 40 / outdoor -3 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 40 / outdoor 0,8.0,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 40 / outdoor 0 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 40 / outdoor 2,8.2,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 40 / outdoor 2 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 45 / outdoor -5,7.2,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 45 / outdoor -5 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 45 / outdoor -3,7.4,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 45 / outdoor -3 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 45 / outdoor 0,7.8,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 45 / outdoor 0 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 45 / outdoor 2,8.0,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 45 / outdoor 2 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 50 / outdoor -5,7.0,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 50 / outdoor -5 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 50 / outdoor -3,7.2,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 50 / outdoor -3 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 50 / outdoor 0,7.6,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 50 / outdoor 0 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 50 / outdoor 2,7.8,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 50 / outdoor 2 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 55 / outdoor -5,6.8,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 55 / outdoor -5 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 55 / outdoor -3,7.0,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 55 / outdoor -3 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 55 / outdoor 0,7.3,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 55 / outdoor 0 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 55 / outdoor 2,7.5,TW-PI-SPLIT-OUT-02.pdf p2
+Tarnwell Fell Split 8kW + TWS-I-WM,Capacity,flow 55 / outdoor 2 includes defrost,Yes,TW-PI-SPLIT-OUT-02.pdf p2

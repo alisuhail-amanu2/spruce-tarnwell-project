@@ -1,0 +1,30 @@
+{
+ "source_file": "TW-PI-SPLIT-WM-02.pdf",
+ "doc_code": "TW-PI-SPLIT-WM",
+ "doc_type": "product_information",
+ "revision": 2,
+ "issue_date": null,
+ "extracted_by": "Claude (AI), 2026-12-12",
+ "checked_by": null,
+ "checked_on": null,
+ "units": [
+  {
+   "model_number": "TWS-I-WM",
+   "product_name": "Fell Split wall unit",
+   "unit_role": "indoor",
+   "fields": {
+    "connection_size": {
+     "value": "1\" flat face",
+     "page": 1,
+     "evidence": "Water connections 1\" flat face"
+    },
+    "integral_expansion_vessel": {
+     "value": "10 litres",
+     "page": 1,
+     "evidence": "Expansion vessel 10 litres"
+    }
+   }
+  }
+ ],
+ "issue_label": "2024/25"
+}

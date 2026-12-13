@@ -1,0 +1,741 @@
+{
+ "source_file": "FellClassic_TD_0924.pdf",
+ "doc_code": "TW-DS-CLASSIC-UK",
+ "doc_type": "datasheet",
+ "revision": 6,
+ "issue_date": "2024-09",
+ "extracted_by": "Claude (AI), 2026-12-12",
+ "checked_by": null,
+ "checked_on": null,
+ "units": [
+  {
+   "model_number": "TWC-05-R32",
+   "product_name": "Fell Classic 5",
+   "unit_role": "monobloc",
+   "fields": {
+    "refrigerant_quantity_kg": {
+     "value": 1.1,
+     "page": 1,
+     "evidence": "Refrigerant charge kg 1.10 1.60",
+     "note": "Merged cell: 1.10 spans Classic 5 and 7, 1.60 spans 9 and 11"
+    },
+    "weight_kg": {
+     "value": 64,
+     "page": 1,
+     "evidence": "Weight, ready for operation kg 64 66 84 96",
+     "note": "Data sheet says weights are approximate"
+    },
+    "width_mm": {
+     "value": 980,
+     "page": 1,
+     "evidence": "Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420"
+    },
+    "height_mm": {
+     "value": 700,
+     "page": 1,
+     "evidence": "Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420"
+    },
+    "depth_mm": {
+     "value": 400,
+     "page": 1,
+     "evidence": "Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420"
+    },
+    "rated_capacity_kw": {
+     "value": 5.0,
+     "page": 1,
+     "evidence": "Rated heat output A7/W35 kW 5.00 7.00 9.00 11.00"
+    },
+    "nominal_flow_rate_lpm": {
+     "value": 0.86,
+     "page": 1,
+     "evidence": "Nominal flow rate, ΔT 5 K m³/h 0.86 1.21 1.55 1.90",
+     "unit": "m3/h"
+    },
+    "minimum_water_content_l": {
+     "value": 25,
+     "page": 1,
+     "evidence": "Minimum system water volume litres 25 35 45 55"
+    },
+    "connection_size": {
+     "value": "G 1\" male",
+     "page": 1,
+     "evidence": "Heating circuit connections G 1\" male G 1¼\" male"
+    },
+    "breaker_needed": {
+     "value": "16A Type C MCB",
+     "page": 1,
+     "evidence": "Circuit breaker, type C MCB A 16 20 25 32"
+    },
+    "phase": {
+     "value": "1 PH",
+     "page": 1,
+     "evidence": "Power supply 230 V / 1~ / 50 Hz"
+    },
+    "sound_power_db": {
+     "value": 57,
+     "page": 1,
+     "evidence": "Sound power level, EN 12102 dB(A) 57 58 60 62",
+     "note": "Measured at A7/W55"
+    },
+    "integral_expansion_vessel": {
+     "value": "6 litres",
+     "page": 1,
+     "evidence": "Built-in pump, flow switch and 6 litre expansion vessel."
+    },
+    "acceptable_antifreeze": {
+     "value": "Propylene glycol up to 30%, or anti-freeze valves",
+     "page": 2,
+     "evidence": "Fill the system with propylene glycol at up to 30%, or fit anti-freeze valves."
+    },
+    "coastal_location_restriction": {
+     "value": "Not suitable for sites within 1 km of the sea",
+     "page": 1,
+     "evidence": "Not suitable for sites within 1 km of the sea."
+    },
+    "warranty": {
+     "value": "5 years standard - 7 years with a Tarnwell Partner",
+     "page": 1,
+     "evidence": "Guarantee 5 years as standard, 7 years with a Tarnwell Partner."
+    },
+    "refrigerant_type": {
+     "value": "R32",
+     "page": 1,
+     "evidence": "Refrigerant R32"
+    },
+    "typical_primary_pipework_mm": {
+     "value": 22,
+     "page": 1,
+     "evidence": "Typical primary pipework mm 22 28"
+    }
+   },
+   "capacity": {
+    "page": 2,
+    "units": "kW",
+    "layout": "flow_rows",
+    "row_label": "{t} °C",
+    "includes_defrost": false,
+    "defrost_evidence": "Defrost losses are not included in these figures.",
+    "outdoor_temps": [
+     -15,
+     -10,
+     -7,
+     -5,
+     -3,
+     0,
+     2,
+     7,
+     12
+    ],
+    "rows": {
+     "35": [
+      3.8,
+      4.3,
+      4.7,
+      4.9,
+      5.0,
+      5.2,
+      5.4,
+      6.4,
+      7.0
+     ],
+     "40": [
+      3.7,
+      4.2,
+      4.5,
+      4.7,
+      4.9,
+      5.1,
+      5.3,
+      6.2,
+      6.8
+     ],
+     "45": [
+      3.6,
+      4.1,
+      4.4,
+      4.6,
+      4.7,
+      5.0,
+      5.1,
+      6.1,
+      6.6
+     ],
+     "50": [
+      3.5,
+      4.0,
+      4.3,
+      4.5,
+      4.6,
+      4.8,
+      5.0,
+      5.9,
+      6.4
+     ],
+     "55": [
+      3.4,
+      3.8,
+      4.1,
+      4.3,
+      4.4,
+      4.7,
+      4.8,
+      5.7,
+      6.2
+     ],
+     "60": [
+      3.3,
+      3.7,
+      4.0,
+      4.2,
+      4.3,
+      4.5,
+      4.6,
+      5.5,
+      6.0
+     ]
+    }
+   }
+  },
+  {
+   "model_number": "TWC-07-R32",
+   "product_name": "Fell Classic 7",
+   "unit_role": "monobloc",
+   "fields": {
+    "refrigerant_quantity_kg": {
+     "value": 1.1,
+     "page": 1,
+     "evidence": "Refrigerant charge kg 1.10 1.60",
+     "note": "Merged cell: 1.10 spans Classic 5 and 7, 1.60 spans 9 and 11"
+    },
+    "weight_kg": {
+     "value": 66,
+     "page": 1,
+     "evidence": "Weight, ready for operation kg 64 66 84 96",
+     "note": "Data sheet says weights are approximate"
+    },
+    "width_mm": {
+     "value": 980,
+     "page": 1,
+     "evidence": "Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420"
+    },
+    "height_mm": {
+     "value": 700,
+     "page": 1,
+     "evidence": "Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420"
+    },
+    "depth_mm": {
+     "value": 400,
+     "page": 1,
+     "evidence": "Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420"
+    },
+    "rated_capacity_kw": {
+     "value": 7.0,
+     "page": 1,
+     "evidence": "Rated heat output A7/W35 kW 5.00 7.00 9.00 11.00"
+    },
+    "nominal_flow_rate_lpm": {
+     "value": 1.21,
+     "page": 1,
+     "evidence": "Nominal flow rate, ΔT 5 K m³/h 0.86 1.21 1.55 1.90",
+     "unit": "m3/h"
+    },
+    "minimum_water_content_l": {
+     "value": 35,
+     "page": 1,
+     "evidence": "Minimum system water volume litres 25 35 45 55"
+    },
+    "connection_size": {
+     "value": "G 1\" male",
+     "page": 1,
+     "evidence": "Heating circuit connections G 1\" male G 1¼\" male"
+    },
+    "breaker_needed": {
+     "value": "20A Type C MCB",
+     "page": 1,
+     "evidence": "Circuit breaker, type C MCB A 16 20 25 32"
+    },
+    "phase": {
+     "value": "1 PH",
+     "page": 1,
+     "evidence": "Power supply 230 V / 1~ / 50 Hz"
+    },
+    "sound_power_db": {
+     "value": 58,
+     "page": 1,
+     "evidence": "Sound power level, EN 12102 dB(A) 57 58 60 62",
+     "note": "Measured at A7/W55"
+    },
+    "integral_expansion_vessel": {
+     "value": "6 litres",
+     "page": 1,
+     "evidence": "Built-in pump, flow switch and 6 litre expansion vessel."
+    },
+    "acceptable_antifreeze": {
+     "value": "Propylene glycol up to 30%, or anti-freeze valves",
+     "page": 2,
+     "evidence": "Fill the system with propylene glycol at up to 30%, or fit anti-freeze valves."
+    },
+    "coastal_location_restriction": {
+     "value": "Not suitable for sites within 1 km of the sea",
+     "page": 1,
+     "evidence": "Not suitable for sites within 1 km of the sea."
+    },
+    "warranty": {
+     "value": "5 years standard - 7 years with a Tarnwell Partner",
+     "page": 1,
+     "evidence": "Guarantee 5 years as standard, 7 years with a Tarnwell Partner."
+    }
+   },
+   "capacity": {
+    "page": 2,
+    "units": "kW",
+    "layout": "flow_rows",
+    "row_label": "{t} °C",
+    "includes_defrost": false,
+    "defrost_evidence": "Defrost losses are not included in these figures.",
+    "outdoor_temps": [
+     -15,
+     -10,
+     -7,
+     -5,
+     -3,
+     0,
+     2,
+     7,
+     12
+    ],
+    "rows": {
+     "35": [
+      5.4,
+      6.0,
+      6.5,
+      6.8,
+      7.0,
+      7.3,
+      7.5,
+      8.9,
+      9.7
+     ],
+     "40": [
+      5.2,
+      5.9,
+      6.4,
+      6.6,
+      6.8,
+      7.2,
+      7.4,
+      8.7,
+      9.5
+     ],
+     "45": [
+      5.1,
+      5.7,
+      6.2,
+      6.5,
+      6.6,
+      7.0,
+      7.2,
+      8.5,
+      9.3
+     ],
+     "50": [
+      4.9,
+      5.6,
+      6.0,
+      6.2,
+      6.4,
+      6.8,
+      6.9,
+      8.2,
+      9.0
+     ],
+     "55": [
+      4.8,
+      5.4,
+      5.8,
+      6.0,
+      6.2,
+      6.5,
+      6.7,
+      7.9,
+      8.7
+     ],
+     "60": [
+      4.6,
+      5.2,
+      5.6,
+      5.8,
+      6.0,
+      6.3,
+      6.5,
+      7.7,
+      8.4
+     ]
+    }
+   }
+  },
+  {
+   "model_number": "TWC-09-R32",
+   "product_name": "Fell Classic 9",
+   "unit_role": "monobloc",
+   "fields": {
+    "refrigerant_quantity_kg": {
+     "value": 1.6,
+     "page": 1,
+     "evidence": "Refrigerant charge kg 1.10 1.60",
+     "note": "Merged cell: 1.10 spans Classic 5 and 7, 1.60 spans 9 and 11"
+    },
+    "weight_kg": {
+     "value": 84,
+     "page": 1,
+     "evidence": "Weight, ready for operation kg 64 66 84 96",
+     "note": "Data sheet says weights are approximate"
+    },
+    "width_mm": {
+     "value": 1080,
+     "page": 1,
+     "evidence": "Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420"
+    },
+    "height_mm": {
+     "value": 860,
+     "page": 1,
+     "evidence": "Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420"
+    },
+    "depth_mm": {
+     "value": 420,
+     "page": 1,
+     "evidence": "Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420"
+    },
+    "rated_capacity_kw": {
+     "value": 9.0,
+     "page": 1,
+     "evidence": "Rated heat output A7/W35 kW 5.00 7.00 9.00 11.00"
+    },
+    "nominal_flow_rate_lpm": {
+     "value": 1.55,
+     "page": 1,
+     "evidence": "Nominal flow rate, ΔT 5 K m³/h 0.86 1.21 1.55 1.90",
+     "unit": "m3/h"
+    },
+    "minimum_water_content_l": {
+     "value": 45,
+     "page": 1,
+     "evidence": "Minimum system water volume litres 25 35 45 55"
+    },
+    "connection_size": {
+     "value": "G 1\" male",
+     "page": 1,
+     "evidence": "Heating circuit connections G 1\" male G 1¼\" male"
+    },
+    "breaker_needed": {
+     "value": "25A Type C MCB",
+     "page": 1,
+     "evidence": "Circuit breaker, type C MCB A 16 20 25 32"
+    },
+    "phase": {
+     "value": "1 PH",
+     "page": 1,
+     "evidence": "Power supply 230 V / 1~ / 50 Hz"
+    },
+    "sound_power_db": {
+     "value": 60,
+     "page": 1,
+     "evidence": "Sound power level, EN 12102 dB(A) 57 58 60 62",
+     "note": "Measured at A7/W55"
+    },
+    "integral_expansion_vessel": {
+     "value": "6 litres",
+     "page": 1,
+     "evidence": "Built-in pump, flow switch and 6 litre expansion vessel."
+    },
+    "acceptable_antifreeze": {
+     "value": "Propylene glycol up to 30%, or anti-freeze valves",
+     "page": 2,
+     "evidence": "Fill the system with propylene glycol at up to 30%, or fit anti-freeze valves."
+    },
+    "coastal_location_restriction": {
+     "value": "Not suitable for sites within 1 km of the sea",
+     "page": 1,
+     "evidence": "Not suitable for sites within 1 km of the sea."
+    },
+    "warranty": {
+     "value": "5 years standard - 7 years with a Tarnwell Partner",
+     "page": 1,
+     "evidence": "Guarantee 5 years as standard, 7 years with a Tarnwell Partner."
+    },
+    "typical_primary_pipework_mm": {
+     "value": 28,
+     "page": 1,
+     "evidence": "Typical primary pipework mm 22 28"
+    }
+   },
+   "capacity": {
+    "page": 2,
+    "units": "kW",
+    "layout": "flow_rows",
+    "row_label": "{t} °C",
+    "includes_defrost": false,
+    "defrost_evidence": "Defrost losses are not included in these figures.",
+    "outdoor_temps": [
+     -15,
+     -10,
+     -7,
+     -5,
+     -3,
+     0,
+     2,
+     7,
+     12
+    ],
+    "rows": {
+     "35": [
+      6.9,
+      7.8,
+      8.4,
+      8.7,
+      9.0,
+      9.4,
+      9.7,
+      11.5,
+      12.5
+     ],
+     "40": [
+      6.7,
+      7.6,
+      8.2,
+      8.5,
+      8.8,
+      9.2,
+      9.5,
+      11.2,
+      12.2
+     ],
+     "45": [
+      6.5,
+      7.4,
+      8.0,
+      8.3,
+      8.5,
+      9.0,
+      9.2,
+      10.9,
+      11.9
+     ],
+     "50": [
+      6.3,
+      7.1,
+      7.7,
+      8.0,
+      8.3,
+      8.7,
+      8.9,
+      10.5,
+      11.5
+     ],
+     "55": [
+      6.1,
+      6.9,
+      7.5,
+      7.8,
+      8.0,
+      8.4,
+      8.6,
+      10.2,
+      11.1
+     ],
+     "60": [
+      5.9,
+      6.7,
+      7.2,
+      7.5,
+      7.7,
+      8.1,
+      8.3,
+      9.9,
+      10.8
+     ]
+    }
+   }
+  },
+  {
+   "model_number": "TWC-11-R32",
+   "product_name": "Fell Classic 11",
+   "unit_role": "monobloc",
+   "fields": {
+    "refrigerant_quantity_kg": {
+     "value": 1.6,
+     "page": 1,
+     "evidence": "Refrigerant charge kg 1.10 1.60",
+     "note": "Merged cell: 1.10 spans Classic 5 and 7, 1.60 spans 9 and 11"
+    },
+    "weight_kg": {
+     "value": 96,
+     "page": 1,
+     "evidence": "Weight, ready for operation kg 64 66 84 96",
+     "note": "Data sheet says weights are approximate"
+    },
+    "width_mm": {
+     "value": 1080,
+     "page": 1,
+     "evidence": "Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420"
+    },
+    "height_mm": {
+     "value": 860,
+     "page": 1,
+     "evidence": "Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420"
+    },
+    "depth_mm": {
+     "value": 420,
+     "page": 1,
+     "evidence": "Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420"
+    },
+    "rated_capacity_kw": {
+     "value": 11.0,
+     "page": 1,
+     "evidence": "Rated heat output A7/W35 kW 5.00 7.00 9.00 11.00"
+    },
+    "nominal_flow_rate_lpm": {
+     "value": 1.9,
+     "page": 1,
+     "evidence": "Nominal flow rate, ΔT 5 K m³/h 0.86 1.21 1.55 1.90",
+     "unit": "m3/h"
+    },
+    "minimum_water_content_l": {
+     "value": 55,
+     "page": 1,
+     "evidence": "Minimum system water volume litres 25 35 45 55"
+    },
+    "connection_size": {
+     "value": "G 1¼\" male",
+     "page": 1,
+     "evidence": "Heating circuit connections G 1\" male G 1¼\" male"
+    },
+    "breaker_needed": {
+     "value": "32A Type C MCB",
+     "page": 1,
+     "evidence": "Circuit breaker, type C MCB A 16 20 25 32"
+    },
+    "phase": {
+     "value": "1 PH",
+     "page": 1,
+     "evidence": "Power supply 230 V / 1~ / 50 Hz"
+    },
+    "sound_power_db": {
+     "value": 62,
+     "page": 1,
+     "evidence": "Sound power level, EN 12102 dB(A) 57 58 60 62",
+     "note": "Measured at A7/W55"
+    },
+    "integral_expansion_vessel": {
+     "value": "6 litres",
+     "page": 1,
+     "evidence": "Built-in pump, flow switch and 6 litre expansion vessel."
+    },
+    "acceptable_antifreeze": {
+     "value": "Propylene glycol up to 30%, or anti-freeze valves",
+     "page": 2,
+     "evidence": "Fill the system with propylene glycol at up to 30%, or fit anti-freeze valves."
+    },
+    "coastal_location_restriction": {
+     "value": "Not suitable for sites within 1 km of the sea",
+     "page": 1,
+     "evidence": "Not suitable for sites within 1 km of the sea."
+    },
+    "warranty": {
+     "value": "5 years standard - 7 years with a Tarnwell Partner",
+     "page": 1,
+     "evidence": "Guarantee 5 years as standard, 7 years with a Tarnwell Partner."
+    }
+   },
+   "capacity": {
+    "page": 2,
+    "units": "kW",
+    "layout": "flow_rows",
+    "row_label": "{t} °C",
+    "includes_defrost": false,
+    "defrost_evidence": "Defrost losses are not included in these figures.",
+    "outdoor_temps": [
+     -15,
+     -10,
+     -7,
+     -5,
+     -3,
+     0,
+     2,
+     7,
+     12
+    ],
+    "rows": {
+     "35": [
+      8.4,
+      9.5,
+      10.2,
+      10.7,
+      11.0,
+      11.5,
+      11.9,
+      14.0,
+      15.3
+     ],
+     "40": [
+      8.2,
+      9.2,
+      10.0,
+      10.4,
+      10.7,
+      11.2,
+      11.6,
+      13.7,
+      14.9
+     ],
+     "45": [
+      8.0,
+      9.0,
+      9.7,
+      10.1,
+      10.4,
+      11.0,
+      11.3,
+      13.3,
+      14.5
+     ],
+     "50": [
+      7.7,
+      8.7,
+      9.4,
+      9.8,
+      10.1,
+      10.6,
+      10.9,
+      12.9,
+      14.1
+     ],
+     "55": [
+      7.5,
+      8.4,
+      9.1,
+      9.5,
+      9.8,
+      10.3,
+      10.6,
+      12.5,
+      13.6
+     ],
+     "60": [
+      7.2,
+      8.2,
+      8.8,
+      9.2,
+      9.5,
+      9.9,
+      10.2,
+      12.1,
+      13.2
+     ]
+    }
+   }
+  }
+ ],
+ "scanned": true,
+ "note": "Scanned document, no text layer; page 2 printed rotated 90 degrees. Refrigerant row shows R32 for Classic 5 and a ditto mark for 7/9/11 (not read as a value). Typical pipework shows a mark for 7 and 11."
+}

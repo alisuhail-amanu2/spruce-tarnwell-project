@@ -1,0 +1,274 @@
+{
+ "source_file": "TW-DS-FELL-0810-UK_0523.pdf",
+ "doc_code": "TW-DS-FELL-0810-UK",
+ "doc_type": "datasheet",
+ "revision": 2,
+ "issue_date": "2023-05",
+ "extracted_by": "Claude (AI), 2026-12-12",
+ "checked_by": null,
+ "checked_on": null,
+ "units": [
+  {
+   "model_number": "TWM-08-R290",
+   "product_name": "Fell 8",
+   "unit_role": "monobloc",
+   "fields": {
+    "refrigerant_type": {
+     "value": "R290",
+     "page": 2,
+     "evidence": "Refrigerant R290 R290"
+    },
+    "refrigerant_quantity_kg": {
+     "value": 0.85,
+     "page": 2,
+     "evidence": "Refrigerant charge kg 0.85 0.85"
+    },
+    "weight_kg": {
+     "value": 92,
+     "page": 2,
+     "evidence": "Weight, ready for operation kg 92 95"
+    },
+    "sound_power_db": {
+     "value": 58,
+     "page": 1,
+     "evidence": "Fell 8 50 40 36 53 58",
+     "note": "Sound power EN 12102 column (last)"
+    },
+    "rated_capacity_kw": {
+     "value": 8.0,
+     "page": 2,
+     "evidence": "Rated heat output A7/W35 kW 8.00 10.00"
+    }
+   },
+   "capacity": {
+    "page": 2,
+    "units": "kW",
+    "layout": "flow_rows",
+    "row_label": "{t} °C",
+    "includes_defrost": true,
+    "defrost_evidence": "Integrated values to EN 14511, including the effect of defrost cycles.",
+    "outdoor_temps": [
+     -15,
+     -10,
+     -7,
+     -5,
+     -3,
+     0,
+     2,
+     7,
+     12
+    ],
+    "rows": {
+     "35": [
+      6.1,
+      6.8,
+      7.4,
+      7.7,
+      7.9,
+      8.3,
+      8.5,
+      10.1,
+      11.0
+     ],
+     "40": [
+      5.9,
+      6.7,
+      7.2,
+      7.5,
+      7.7,
+      8.1,
+      8.3,
+      9.8,
+      10.7
+     ],
+     "45": [
+      5.8,
+      6.5,
+      7.0,
+      7.3,
+      7.5,
+      7.9,
+      8.1,
+      9.6,
+      10.5
+     ],
+     "50": [
+      5.6,
+      6.3,
+      6.8,
+      7.1,
+      7.3,
+      7.6,
+      7.9,
+      9.3,
+      10.1
+     ],
+     "55": [
+      5.4,
+      6.1,
+      6.6,
+      6.8,
+      7.0,
+      7.4,
+      7.6,
+      9.0,
+      9.8
+     ],
+     "65": [
+      5.0,
+      5.7,
+      6.1,
+      6.4,
+      6.6,
+      6.9,
+      7.1,
+      8.4,
+      9.1
+     ],
+     "75": [
+      4.6,
+      5.2,
+      5.6,
+      5.8,
+      6.0,
+      6.3,
+      6.5,
+      7.7,
+      8.4
+     ]
+    }
+   }
+  },
+  {
+   "model_number": "TWM-10-R290",
+   "product_name": "Fell 10",
+   "unit_role": "monobloc",
+   "fields": {
+    "refrigerant_type": {
+     "value": "R290",
+     "page": 2,
+     "evidence": "Refrigerant R290 R290"
+    },
+    "refrigerant_quantity_kg": {
+     "value": 0.85,
+     "page": 2,
+     "evidence": "Refrigerant charge kg 0.85 0.85"
+    },
+    "weight_kg": {
+     "value": 95,
+     "page": 2,
+     "evidence": "Weight, ready for operation kg 92 95"
+    },
+    "sound_power_db": {
+     "value": 60,
+     "page": 1,
+     "evidence": "Fell 10 52 42 38 55 60",
+     "note": "Sound power EN 12102 column (last)"
+    },
+    "rated_capacity_kw": {
+     "value": 10.0,
+     "page": 2,
+     "evidence": "Rated heat output A7/W35 kW 8.00 10.00"
+    }
+   },
+   "capacity": {
+    "page": 2,
+    "units": "kW",
+    "layout": "flow_rows",
+    "row_label": "{t} °C",
+    "includes_defrost": true,
+    "defrost_evidence": "Integrated values to EN 14511, including the effect of defrost cycles.",
+    "outdoor_temps": [
+     -15,
+     -10,
+     -7,
+     -5,
+     -3,
+     0,
+     2,
+     7,
+     12
+    ],
+    "rows": {
+     "35": [
+      7.6,
+      8.5,
+      9.2,
+      9.6,
+      9.9,
+      10.4,
+      10.7,
+      12.6,
+      13.8
+     ],
+     "40": [
+      7.4,
+      8.3,
+      9.0,
+      9.4,
+      9.6,
+      10.1,
+      10.4,
+      12.3,
+      13.4
+     ],
+     "45": [
+      7.2,
+      8.1,
+      8.8,
+      9.1,
+      9.4,
+      9.9,
+      10.1,
+      12.0,
+      13.1
+     ],
+     "50": [
+      7.0,
+      7.9,
+      8.5,
+      8.8,
+      9.1,
+      9.5,
+      9.8,
+      11.6,
+      12.7
+     ],
+     "55": [
+      6.7,
+      7.6,
+      8.2,
+      8.5,
+      8.8,
+      9.2,
+      9.5,
+      11.2,
+      12.3
+     ],
+     "65": [
+      6.3,
+      7.1,
+      7.6,
+      8.0,
+      8.2,
+      8.6,
+      8.9,
+      10.5,
+      11.4
+     ],
+     "75": [
+      5.8,
+      6.5,
+      7.0,
+      7.3,
+      7.5,
+      7.9,
+      8.1,
+      9.6,
+      10.5
+     ]
+    }
+   }
+  }
+ ]
+}

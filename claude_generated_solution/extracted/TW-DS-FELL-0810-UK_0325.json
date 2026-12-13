@@ -1,0 +1,376 @@
+{
+ "source_file": "TW-DS-FELL-0810-UK_0325.pdf",
+ "doc_code": "TW-DS-FELL-0810-UK",
+ "doc_type": "datasheet",
+ "revision": 3,
+ "issue_date": "2025-03",
+ "extracted_by": "Claude (AI), 2026-12-12",
+ "checked_by": null,
+ "checked_on": null,
+ "units": [
+  {
+   "model_number": "TWM-08-R290",
+   "product_name": "Fell 8",
+   "unit_role": "monobloc",
+   "fields": {
+    "refrigerant_type": {
+     "value": "R290",
+     "page": 2,
+     "evidence": "Refrigerant R290 R290"
+    },
+    "refrigerant_quantity_kg": {
+     "value": 0.8,
+     "page": 2,
+     "evidence": "Refrigerant charge kg 0.80 0.80"
+    },
+    "weight_kg": {
+     "value": 92,
+     "page": 2,
+     "evidence": "Weight, ready for operation kg 92 95"
+    },
+    "sound_power_db": {
+     "value": 58,
+     "page": 1,
+     "evidence": "Fell 8 50 40 36 53 58",
+     "note": "Sound power EN 12102 column (last)"
+    },
+    "rated_capacity_kw": {
+     "value": 8.0,
+     "page": 2,
+     "evidence": "Rated heat output A7/W35 kW 8.00 10.00"
+    },
+    "width_mm": {
+     "value": 1150,
+     "page": 2,
+     "evidence": "1150 440",
+     "note": "Front-view drawing; casing only"
+    },
+    "height_mm": {
+     "value": 850,
+     "page": 2,
+     "evidence": "850",
+     "from_image": true,
+     "note": "Rotated label on the front-view drawing (text layer reads it reversed); casing only, +45 mm on feet"
+    },
+    "depth_mm": {
+     "value": 440,
+     "page": 2,
+     "evidence": "1150 440",
+     "note": "Side-view drawing; casing only"
+    },
+    "minimum_water_content_l": {
+     "value": 30,
+     "page": 2,
+     "evidence": "Minimum system water volume litres 30 30"
+    },
+    "nominal_flow_rate_lpm": {
+     "value": 23.0,
+     "page": 2,
+     "evidence": "Nominal flow rate, ΔT 5 K l/min 23.0 28.7"
+    },
+    "connection_size": {
+     "value": "G 1\" male",
+     "page": 2,
+     "evidence": "Heating circuit connections G 1\" male G 1\" male"
+    },
+    "breaker_needed": {
+     "value": "20A Type C MCB",
+     "page": 2,
+     "evidence": "Circuit breaker, type C MCB A 20 25"
+    },
+    "phase": {
+     "value": "1 PH",
+     "page": 2,
+     "evidence": "Power supply 230 V / 1~ / 50 Hz"
+    },
+    "warranty": {
+     "value": "5 years standard - 7 years with a Tarnwell Partner",
+     "page": 1,
+     "evidence": "5 years as standard, 7 years with a Tarnwell Partner."
+    }
+   },
+   "capacity": {
+    "page": 2,
+    "units": "kW",
+    "layout": "flow_rows",
+    "row_label": "{t} °C",
+    "includes_defrost": true,
+    "defrost_evidence": "Integrated values to EN 14511, including the effect of defrost cycles.",
+    "outdoor_temps": [
+     -15,
+     -10,
+     -7,
+     -5,
+     -3,
+     0,
+     2,
+     7,
+     12
+    ],
+    "rows": {
+     "35": [
+      6.2,
+      7.0,
+      7.6,
+      7.9,
+      8.2,
+      8.6,
+      8.8,
+      10.4,
+      11.4
+     ],
+     "40": [
+      6.1,
+      6.9,
+      7.4,
+      7.7,
+      8.0,
+      8.3,
+      8.6,
+      10.1,
+      11.1
+     ],
+     "45": [
+      5.9,
+      6.7,
+      7.2,
+      7.5,
+      7.8,
+      8.1,
+      8.4,
+      9.9,
+      10.8
+     ],
+     "50": [
+      5.7,
+      6.5,
+      7.0,
+      7.3,
+      7.5,
+      7.9,
+      8.1,
+      9.6,
+      10.5
+     ],
+     "55": [
+      5.6,
+      6.3,
+      6.8,
+      7.0,
+      7.3,
+      7.6,
+      7.8,
+      9.3,
+      10.1
+     ],
+     "65": [
+      5.2,
+      5.8,
+      6.3,
+      6.6,
+      6.8,
+      7.1,
+      7.3,
+      8.6,
+      9.4
+     ],
+     "75": [
+      4.7,
+      5.4,
+      5.8,
+      6.0,
+      6.2,
+      6.5,
+      6.7,
+      7.9,
+      8.6
+     ]
+    }
+   }
+  },
+  {
+   "model_number": "TWM-10-R290",
+   "product_name": "Fell 10",
+   "unit_role": "monobloc",
+   "fields": {
+    "refrigerant_type": {
+     "value": "R290",
+     "page": 2,
+     "evidence": "Refrigerant R290 R290"
+    },
+    "refrigerant_quantity_kg": {
+     "value": 0.8,
+     "page": 2,
+     "evidence": "Refrigerant charge kg 0.80 0.80"
+    },
+    "weight_kg": {
+     "value": 95,
+     "page": 2,
+     "evidence": "Weight, ready for operation kg 92 95"
+    },
+    "sound_power_db": {
+     "value": 62,
+     "page": 1,
+     "evidence": "Fell 10 54 44 40 57 62",
+     "note": "Sound power EN 12102 column (last)"
+    },
+    "rated_capacity_kw": {
+     "value": 10.0,
+     "page": 2,
+     "evidence": "Rated heat output A7/W35 kW 8.00 10.00"
+    },
+    "width_mm": {
+     "value": 1150,
+     "page": 2,
+     "evidence": "1150 440",
+     "note": "Front-view drawing; casing only"
+    },
+    "height_mm": {
+     "value": 850,
+     "page": 2,
+     "evidence": "850",
+     "from_image": true,
+     "note": "Rotated label on the front-view drawing (text layer reads it reversed); casing only, +45 mm on feet"
+    },
+    "depth_mm": {
+     "value": 440,
+     "page": 2,
+     "evidence": "1150 440",
+     "note": "Side-view drawing; casing only"
+    },
+    "minimum_water_content_l": {
+     "value": 30,
+     "page": 2,
+     "evidence": "Minimum system water volume litres 30 30"
+    },
+    "nominal_flow_rate_lpm": {
+     "value": 28.7,
+     "page": 2,
+     "evidence": "Nominal flow rate, ΔT 5 K l/min 23.0 28.7"
+    },
+    "connection_size": {
+     "value": "G 1\" male",
+     "page": 2,
+     "evidence": "Heating circuit connections G 1\" male G 1\" male"
+    },
+    "breaker_needed": {
+     "value": "25A Type C MCB",
+     "page": 2,
+     "evidence": "Circuit breaker, type C MCB A 20 25"
+    },
+    "phase": {
+     "value": "1 PH",
+     "page": 2,
+     "evidence": "Power supply 230 V / 1~ / 50 Hz"
+    },
+    "warranty": {
+     "value": "5 years standard - 7 years with a Tarnwell Partner",
+     "page": 1,
+     "evidence": "5 years as standard, 7 years with a Tarnwell Partner."
+    }
+   },
+   "capacity": {
+    "page": 2,
+    "units": "kW",
+    "layout": "flow_rows",
+    "row_label": "{t} °C",
+    "includes_defrost": true,
+    "defrost_evidence": "Integrated values to EN 14511, including the effect of defrost cycles.",
+    "outdoor_temps": [
+     -15,
+     -10,
+     -7,
+     -5,
+     -3,
+     0,
+     2,
+     7,
+     12
+    ],
+    "rows": {
+     "35": [
+      7.8,
+      8.8,
+      9.5,
+      9.9,
+      10.2,
+      10.7,
+      11.0,
+      13.0,
+      14.2
+     ],
+     "40": [
+      7.6,
+      8.6,
+      9.3,
+      9.7,
+      9.9,
+      10.4,
+      10.7,
+      12.7,
+      13.8
+     ],
+     "45": [
+      7.4,
+      8.4,
+      9.0,
+      9.4,
+      9.7,
+      10.2,
+      10.5,
+      12.4,
+      13.5
+     ],
+     "50": [
+      7.2,
+      8.1,
+      8.7,
+      9.1,
+      9.4,
+      9.8,
+      10.1,
+      12.0,
+      13.1
+     ],
+     "55": [
+      6.9,
+      7.8,
+      8.5,
+      8.8,
+      9.1,
+      9.5,
+      9.8,
+      11.6,
+      12.6
+     ],
+     "65": [
+      6.5,
+      7.3,
+      7.9,
+      8.2,
+      8.5,
+      8.9,
+      9.1,
+      10.8,
+      11.8
+     ],
+     "75": [
+      5.9,
+      6.7,
+      7.2,
+      7.5,
+      7.8,
+      8.1,
+      8.4,
+      9.9,
+      10.8
+     ]
+    }
+   }
+  }
+ ],
+ "revision_note": {
+  "page": 2,
+  "evidence": "This revision replaces rev. 2 (05/2023). Sound power, refrigerant charge and capacity data have been updated following re-test."
+ }
+}
