@@ -1,0 +1,17 @@
+Product Name,Model No.,Type,Refrigerant,Phase,Nominal Capacity (A7/W35),Sound Power dB(A),Dimensions W x H x D,Weight,Max Flow Temp (C),Compatible Indoor Units
+Fell 4,TWM-04-R290,Monobloc,R290,1,4 kW,54,1050 x 750 x 420 mm,72 kg,75,
+Fell 6, twm-06-r290,monobloc,R290,1,6 kW,55,105 x 75 x 42 cm,74 kg,75,
+Fell 8,TWM-08 R290,Monobloc,R290,1,8000 W,58,1150 x 850 x 440 mm,92 kg,75,
+Fell 10,TWM-10-R290,Monobloc,R290,1,10 kW,62,1150 x 850 x 440 mm,95kg,75,
+Fell 12,TWM-12-R290,Monobloc,R290,1,12 kW,N/A,1250 x 1050 x 460 mm,118 kg,75,
+Fell 12 T,TWM-12T-R290,Monobloc,R290,3,12 kW,,1250 x 1050 x 460 mm,120 kg,75,
+Fell 14,TWM-14-R290,MONOBLOC,R290,1,14 kW,63,1250 x 1050 x 460 mm,121 kg,75,
+Fell Classic 5,TWC-05-R32,Monobloc,R32,1,5 kW,57,980 x 700 x 400 mm,64 kg,60,
+Fell Classic 7,TWC-07-R32 ,Monobloc,R32,1,7 kW,58,980 x 700 x 400 mm,66 kg,60,
+Fell Classic 9,TWC-09-R32,Monobloc,R32,1,9 kW,60,108 x 86 x 42 cm,84 kg,-,
+Fell Classic 11,TWC-11-R32,Monobloc,R32,1,11 kW,62,1080 x 860 x 420 mm,96 kg,60,
+Fell Split 6 outdoor,tws-o06-r32,Split - outdoor,R32,1,6 kW,56,900 x 680 x 360 mm,52 kg,58,TWS-I-WM; TWS-I-CY
+Fell 12 T,TWM-12T-R290,Monobloc,R290,3,12 kW,,1250 x 1050 x 460 mm,122 kg,75,
+Fell Split 8 outdoor,TWS-O08-R32,Split - outdoor,R32,1,8 kW,58,900 x 680 x 360 mm,N/A,58,TWS-I-WM; TWS-I-CY
+Fell Split wall unit,TWS-I-WM,Split - indoor,-,1,-,-,450 x 800 x 320 mm,34 kg,-,
+Fell Split cylinder unit 200L,TWS-I-CY,Split - indoor,-,1,-,-,600 x 1750 x 650 mm,118 kg,-,

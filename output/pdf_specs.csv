@@ -1,0 +1,210 @@
+model_no,unit_role,field,value,source_file,page,source_text,note
+TWC-05-R32,monobloc,refrigerant quantity kg,1.1,FellClassic_TD_0924.pdf,1,Refrigerant charge kg 1.10 1.60,"Merged cell: 1.10 spans Classic 5 and 7, 1.60 spans 9 and 11"
+TWC-05-R32,monobloc,weight kg,64,FellClassic_TD_0924.pdf,1,"Weight, ready for operation kg 64 66 84 96",Data sheet says weights are approximate
+TWC-05-R32,monobloc,width mm,980,FellClassic_TD_0924.pdf,1,"Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420",
+TWC-05-R32,monobloc,height mm,700,FellClassic_TD_0924.pdf,1,"Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420",
+TWC-05-R32,monobloc,depth mm,400,FellClassic_TD_0924.pdf,1,"Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420",
+TWC-05-R32,monobloc,rated capacity kW,5,FellClassic_TD_0924.pdf,1,Rated heat output A7/W35 kW 5.00 7.00 9.00 11.00,
+TWC-05-R32,monobloc,nominal flow rate l per min,14.33,FellClassic_TD_0924.pdf,1,"Nominal flow rate, ΔT 5 K m³/h 0.86 1.21 1.55 1.90",Converted from 0.86 m3/h (x1000/60).
+TWC-05-R32,monobloc,minimum water content litres,25,FellClassic_TD_0924.pdf,1,Minimum system water volume litres 25 35 45 55,
+TWC-05-R32,monobloc,connection size,"G 1"" male",FellClassic_TD_0924.pdf,1,"Heating circuit connections G 1"" male G 1¼"" male",
+TWC-05-R32,monobloc,breaker needed,16A Type C MCB,FellClassic_TD_0924.pdf,1,"Circuit breaker, type C MCB A 16 20 25 32",
+TWC-05-R32,monobloc,Phase,1 PH,FellClassic_TD_0924.pdf,1,Power supply 230 V / 1~ / 50 Hz,
+TWC-05-R32,monobloc,erp sound power level dB A,57,FellClassic_TD_0924.pdf,1,"Sound power level, EN 12102 dB(A) 57 58 60 62",Measured at A7/W55
+TWC-05-R32,monobloc,integral expansion vessel capacity,6 litres,FellClassic_TD_0924.pdf,1,"Built-in pump, flow switch and 6 litre expansion vessel.",
+TWC-05-R32,monobloc,acceptable antifreeze,"Propylene glycol up to 30%, or anti-freeze valves",FellClassic_TD_0924.pdf,2,"Fill the system with propylene glycol at up to 30%, or fit anti-freeze valves.",
+TWC-05-R32,monobloc,coastal location restriction,Not suitable for sites within 1 km of the sea,FellClassic_TD_0924.pdf,1,Not suitable for sites within 1 km of the sea.,
+TWC-05-R32,monobloc,warranty,5 years standard - 7 years with a Tarnwell Partner,FellClassic_TD_0924.pdf,1,"Guarantee 5 years as standard, 7 years with a Tarnwell Partner.",
+TWC-05-R32,monobloc,refrigerant type,R32,FellClassic_TD_0924.pdf,1,Refrigerant R32,
+TWC-05-R32,monobloc,typical primary pipework size mm,22,FellClassic_TD_0924.pdf,1,Typical primary pipework mm 22 28,
+TWC-07-R32,monobloc,refrigerant quantity kg,1.1,FellClassic_TD_0924.pdf,1,Refrigerant charge kg 1.10 1.60,"Merged cell: 1.10 spans Classic 5 and 7, 1.60 spans 9 and 11"
+TWC-07-R32,monobloc,weight kg,66,FellClassic_TD_0924.pdf,1,"Weight, ready for operation kg 64 66 84 96",Data sheet says weights are approximate
+TWC-07-R32,monobloc,width mm,980,FellClassic_TD_0924.pdf,1,"Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420",
+TWC-07-R32,monobloc,height mm,700,FellClassic_TD_0924.pdf,1,"Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420",
+TWC-07-R32,monobloc,depth mm,400,FellClassic_TD_0924.pdf,1,"Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420",
+TWC-07-R32,monobloc,rated capacity kW,7,FellClassic_TD_0924.pdf,1,Rated heat output A7/W35 kW 5.00 7.00 9.00 11.00,
+TWC-07-R32,monobloc,nominal flow rate l per min,20.17,FellClassic_TD_0924.pdf,1,"Nominal flow rate, ΔT 5 K m³/h 0.86 1.21 1.55 1.90",Converted from 1.21 m3/h (x1000/60).
+TWC-07-R32,monobloc,minimum water content litres,35,FellClassic_TD_0924.pdf,1,Minimum system water volume litres 25 35 45 55,
+TWC-07-R32,monobloc,connection size,"G 1"" male",FellClassic_TD_0924.pdf,1,"Heating circuit connections G 1"" male G 1¼"" male",
+TWC-07-R32,monobloc,breaker needed,20A Type C MCB,FellClassic_TD_0924.pdf,1,"Circuit breaker, type C MCB A 16 20 25 32",
+TWC-07-R32,monobloc,Phase,1 PH,FellClassic_TD_0924.pdf,1,Power supply 230 V / 1~ / 50 Hz,
+TWC-07-R32,monobloc,erp sound power level dB A,58,FellClassic_TD_0924.pdf,1,"Sound power level, EN 12102 dB(A) 57 58 60 62",Measured at A7/W55
+TWC-07-R32,monobloc,integral expansion vessel capacity,6 litres,FellClassic_TD_0924.pdf,1,"Built-in pump, flow switch and 6 litre expansion vessel.",
+TWC-07-R32,monobloc,acceptable antifreeze,"Propylene glycol up to 30%, or anti-freeze valves",FellClassic_TD_0924.pdf,2,"Fill the system with propylene glycol at up to 30%, or fit anti-freeze valves.",
+TWC-07-R32,monobloc,coastal location restriction,Not suitable for sites within 1 km of the sea,FellClassic_TD_0924.pdf,1,Not suitable for sites within 1 km of the sea.,
+TWC-07-R32,monobloc,warranty,5 years standard - 7 years with a Tarnwell Partner,FellClassic_TD_0924.pdf,1,"Guarantee 5 years as standard, 7 years with a Tarnwell Partner.",
+TWC-09-R32,monobloc,refrigerant quantity kg,1.6,FellClassic_TD_0924.pdf,1,Refrigerant charge kg 1.10 1.60,"Merged cell: 1.10 spans Classic 5 and 7, 1.60 spans 9 and 11"
+TWC-09-R32,monobloc,weight kg,84,FellClassic_TD_0924.pdf,1,"Weight, ready for operation kg 64 66 84 96",Data sheet says weights are approximate
+TWC-09-R32,monobloc,width mm,1080,FellClassic_TD_0924.pdf,1,"Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420",
+TWC-09-R32,monobloc,height mm,860,FellClassic_TD_0924.pdf,1,"Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420",
+TWC-09-R32,monobloc,depth mm,420,FellClassic_TD_0924.pdf,1,"Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420",
+TWC-09-R32,monobloc,rated capacity kW,9,FellClassic_TD_0924.pdf,1,Rated heat output A7/W35 kW 5.00 7.00 9.00 11.00,
+TWC-09-R32,monobloc,nominal flow rate l per min,25.83,FellClassic_TD_0924.pdf,1,"Nominal flow rate, ΔT 5 K m³/h 0.86 1.21 1.55 1.90",Converted from 1.55 m3/h (x1000/60).
+TWC-09-R32,monobloc,minimum water content litres,45,FellClassic_TD_0924.pdf,1,Minimum system water volume litres 25 35 45 55,
+TWC-09-R32,monobloc,connection size,"G 1"" male",FellClassic_TD_0924.pdf,1,"Heating circuit connections G 1"" male G 1¼"" male",
+TWC-09-R32,monobloc,breaker needed,25A Type C MCB,FellClassic_TD_0924.pdf,1,"Circuit breaker, type C MCB A 16 20 25 32",
+TWC-09-R32,monobloc,Phase,1 PH,FellClassic_TD_0924.pdf,1,Power supply 230 V / 1~ / 50 Hz,
+TWC-09-R32,monobloc,erp sound power level dB A,60,FellClassic_TD_0924.pdf,1,"Sound power level, EN 12102 dB(A) 57 58 60 62",Measured at A7/W55
+TWC-09-R32,monobloc,integral expansion vessel capacity,6 litres,FellClassic_TD_0924.pdf,1,"Built-in pump, flow switch and 6 litre expansion vessel.",
+TWC-09-R32,monobloc,acceptable antifreeze,"Propylene glycol up to 30%, or anti-freeze valves",FellClassic_TD_0924.pdf,2,"Fill the system with propylene glycol at up to 30%, or fit anti-freeze valves.",
+TWC-09-R32,monobloc,coastal location restriction,Not suitable for sites within 1 km of the sea,FellClassic_TD_0924.pdf,1,Not suitable for sites within 1 km of the sea.,
+TWC-09-R32,monobloc,warranty,5 years standard - 7 years with a Tarnwell Partner,FellClassic_TD_0924.pdf,1,"Guarantee 5 years as standard, 7 years with a Tarnwell Partner.",
+TWC-09-R32,monobloc,typical primary pipework size mm,28,FellClassic_TD_0924.pdf,1,Typical primary pipework mm 22 28,
+TWC-11-R32,monobloc,refrigerant quantity kg,1.6,FellClassic_TD_0924.pdf,1,Refrigerant charge kg 1.10 1.60,"Merged cell: 1.10 spans Classic 5 and 7, 1.60 spans 9 and 11"
+TWC-11-R32,monobloc,weight kg,96,FellClassic_TD_0924.pdf,1,"Weight, ready for operation kg 64 66 84 96",Data sheet says weights are approximate
+TWC-11-R32,monobloc,width mm,1080,FellClassic_TD_0924.pdf,1,"Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420",
+TWC-11-R32,monobloc,height mm,860,FellClassic_TD_0924.pdf,1,"Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420",
+TWC-11-R32,monobloc,depth mm,420,FellClassic_TD_0924.pdf,1,"Dimensions, unpacked (W x H x D) mm 980 x 700 x 400 1080 x 860 x 420",
+TWC-11-R32,monobloc,rated capacity kW,11,FellClassic_TD_0924.pdf,1,Rated heat output A7/W35 kW 5.00 7.00 9.00 11.00,
+TWC-11-R32,monobloc,nominal flow rate l per min,31.67,FellClassic_TD_0924.pdf,1,"Nominal flow rate, ΔT 5 K m³/h 0.86 1.21 1.55 1.90",Converted from 1.9 m3/h (x1000/60).
+TWC-11-R32,monobloc,minimum water content litres,55,FellClassic_TD_0924.pdf,1,Minimum system water volume litres 25 35 45 55,
+TWC-11-R32,monobloc,connection size,"G 1¼"" male",FellClassic_TD_0924.pdf,1,"Heating circuit connections G 1"" male G 1¼"" male",
+TWC-11-R32,monobloc,breaker needed,32A Type C MCB,FellClassic_TD_0924.pdf,1,"Circuit breaker, type C MCB A 16 20 25 32",
+TWC-11-R32,monobloc,Phase,1 PH,FellClassic_TD_0924.pdf,1,Power supply 230 V / 1~ / 50 Hz,
+TWC-11-R32,monobloc,erp sound power level dB A,62,FellClassic_TD_0924.pdf,1,"Sound power level, EN 12102 dB(A) 57 58 60 62",Measured at A7/W55
+TWC-11-R32,monobloc,integral expansion vessel capacity,6 litres,FellClassic_TD_0924.pdf,1,"Built-in pump, flow switch and 6 litre expansion vessel.",
+TWC-11-R32,monobloc,acceptable antifreeze,"Propylene glycol up to 30%, or anti-freeze valves",FellClassic_TD_0924.pdf,2,"Fill the system with propylene glycol at up to 30%, or fit anti-freeze valves.",
+TWC-11-R32,monobloc,coastal location restriction,Not suitable for sites within 1 km of the sea,FellClassic_TD_0924.pdf,1,Not suitable for sites within 1 km of the sea.,
+TWC-11-R32,monobloc,warranty,5 years standard - 7 years with a Tarnwell Partner,FellClassic_TD_0924.pdf,1,"Guarantee 5 years as standard, 7 years with a Tarnwell Partner.",
+TWM-04-R290,monobloc,refrigerant type,R290,TW-DS-FELL-0406-UK_0325.pdf,2,Refrigerant R290 R290,
+TWM-04-R290,monobloc,refrigerant quantity kg,0.55,TW-DS-FELL-0406-UK_0325.pdf,2,Refrigerant charge kg 0.55 0.55,
+TWM-04-R290,monobloc,weight kg,72,TW-DS-FELL-0406-UK_0325.pdf,2,"Weight, ready for operation kg 72 74",
+TWM-04-R290,monobloc,erp sound power level dB A,54,TW-DS-FELL-0406-UK_0325.pdf,1,Fell 4 46 36 32 49 54,Sound power EN 12102 column (last)
+TWM-04-R290,monobloc,rated capacity kW,4,TW-DS-FELL-0406-UK_0325.pdf,2,Rated heat output A7/W35 kW 4.00 6.00,
+TWM-04-R290,monobloc,width mm,1050,TW-DS-FELL-0406-UK_0325.pdf,2,1050 420,Front-view drawing; casing only
+TWM-04-R290,monobloc,height mm,750,TW-DS-FELL-0406-UK_0325.pdf,2,750,"Rotated label on the front-view drawing (text layer reads it reversed); casing only, +45 mm on feet"
+TWM-04-R290,monobloc,depth mm,420,TW-DS-FELL-0406-UK_0325.pdf,2,1050 420,Side-view drawing; casing only
+TWM-04-R290,monobloc,minimum water content litres,20,TW-DS-FELL-0406-UK_0325.pdf,2,Minimum system water volume litres 20 20,
+TWM-04-R290,monobloc,nominal flow rate l per min,11.5,TW-DS-FELL-0406-UK_0325.pdf,2,"Nominal flow rate, ΔT 5 K l/min 11.5 17.2",
+TWM-04-R290,monobloc,connection size,"G 1"" male",TW-DS-FELL-0406-UK_0325.pdf,2,"Heating circuit connections G 1"" male G 1"" male",
+TWM-04-R290,monobloc,breaker needed,16A Type C MCB,TW-DS-FELL-0406-UK_0325.pdf,2,"Circuit breaker, type C MCB A 16 16",
+TWM-04-R290,monobloc,Phase,1 PH,TW-DS-FELL-0406-UK_0325.pdf,2,Power supply 230 V / 1~ / 50 Hz,
+TWM-04-R290,monobloc,warranty,5 years standard - 7 years with a Tarnwell Partner,TW-DS-FELL-0406-UK_0325.pdf,1,"5 years as standard, 7 years with a Tarnwell Partner.",
+TWM-06-R290,monobloc,refrigerant type,R290,TW-DS-FELL-0406-UK_0325.pdf,2,Refrigerant R290 R290,
+TWM-06-R290,monobloc,refrigerant quantity kg,0.55,TW-DS-FELL-0406-UK_0325.pdf,2,Refrigerant charge kg 0.55 0.55,
+TWM-06-R290,monobloc,weight kg,74,TW-DS-FELL-0406-UK_0325.pdf,2,"Weight, ready for operation kg 72 74",
+TWM-06-R290,monobloc,erp sound power level dB A,55,TW-DS-FELL-0406-UK_0325.pdf,1,Fell 6 47 37 33 50 55,Sound power EN 12102 column (last)
+TWM-06-R290,monobloc,rated capacity kW,6,TW-DS-FELL-0406-UK_0325.pdf,2,Rated heat output A7/W35 kW 4.00 6.00,
+TWM-06-R290,monobloc,width mm,1050,TW-DS-FELL-0406-UK_0325.pdf,2,1050 420,Front-view drawing; casing only
+TWM-06-R290,monobloc,height mm,750,TW-DS-FELL-0406-UK_0325.pdf,2,750,"Rotated label on the front-view drawing (text layer reads it reversed); casing only, +45 mm on feet"
+TWM-06-R290,monobloc,depth mm,420,TW-DS-FELL-0406-UK_0325.pdf,2,1050 420,Side-view drawing; casing only
+TWM-06-R290,monobloc,minimum water content litres,20,TW-DS-FELL-0406-UK_0325.pdf,2,Minimum system water volume litres 20 20,
+TWM-06-R290,monobloc,nominal flow rate l per min,17.2,TW-DS-FELL-0406-UK_0325.pdf,2,"Nominal flow rate, ΔT 5 K l/min 11.5 17.2",
+TWM-06-R290,monobloc,connection size,"G 1"" male",TW-DS-FELL-0406-UK_0325.pdf,2,"Heating circuit connections G 1"" male G 1"" male",
+TWM-06-R290,monobloc,breaker needed,16A Type C MCB,TW-DS-FELL-0406-UK_0325.pdf,2,"Circuit breaker, type C MCB A 16 16",
+TWM-06-R290,monobloc,Phase,1 PH,TW-DS-FELL-0406-UK_0325.pdf,2,Power supply 230 V / 1~ / 50 Hz,
+TWM-06-R290,monobloc,warranty,5 years standard - 7 years with a Tarnwell Partner,TW-DS-FELL-0406-UK_0325.pdf,1,"5 years as standard, 7 years with a Tarnwell Partner.",
+TWM-08-R290,monobloc,refrigerant type,R290,TW-DS-FELL-0810-UK_0325.pdf,2,Refrigerant R290 R290,
+TWM-08-R290,monobloc,refrigerant quantity kg,0.8,TW-DS-FELL-0810-UK_0325.pdf,2,Refrigerant charge kg 0.80 0.80,
+TWM-08-R290,monobloc,weight kg,92,TW-DS-FELL-0810-UK_0325.pdf,2,"Weight, ready for operation kg 92 95",
+TWM-08-R290,monobloc,erp sound power level dB A,58,TW-DS-FELL-0810-UK_0325.pdf,1,Fell 8 50 40 36 53 58,Sound power EN 12102 column (last)
+TWM-08-R290,monobloc,rated capacity kW,8,TW-DS-FELL-0810-UK_0325.pdf,2,Rated heat output A7/W35 kW 8.00 10.00,
+TWM-08-R290,monobloc,width mm,1150,TW-DS-FELL-0810-UK_0325.pdf,2,1150 440,Front-view drawing; casing only
+TWM-08-R290,monobloc,height mm,850,TW-DS-FELL-0810-UK_0325.pdf,2,850,"Rotated label on the front-view drawing (text layer reads it reversed); casing only, +45 mm on feet"
+TWM-08-R290,monobloc,depth mm,440,TW-DS-FELL-0810-UK_0325.pdf,2,1150 440,Side-view drawing; casing only
+TWM-08-R290,monobloc,minimum water content litres,30,TW-DS-FELL-0810-UK_0325.pdf,2,Minimum system water volume litres 30 30,
+TWM-08-R290,monobloc,nominal flow rate l per min,23,TW-DS-FELL-0810-UK_0325.pdf,2,"Nominal flow rate, ΔT 5 K l/min 23.0 28.7",
+TWM-08-R290,monobloc,connection size,"G 1"" male",TW-DS-FELL-0810-UK_0325.pdf,2,"Heating circuit connections G 1"" male G 1"" male",
+TWM-08-R290,monobloc,breaker needed,20A Type C MCB,TW-DS-FELL-0810-UK_0325.pdf,2,"Circuit breaker, type C MCB A 20 25",
+TWM-08-R290,monobloc,Phase,1 PH,TW-DS-FELL-0810-UK_0325.pdf,2,Power supply 230 V / 1~ / 50 Hz,
+TWM-08-R290,monobloc,warranty,5 years standard - 7 years with a Tarnwell Partner,TW-DS-FELL-0810-UK_0325.pdf,1,"5 years as standard, 7 years with a Tarnwell Partner.",
+TWM-10-R290,monobloc,refrigerant type,R290,TW-DS-FELL-0810-UK_0325.pdf,2,Refrigerant R290 R290,
+TWM-10-R290,monobloc,refrigerant quantity kg,0.8,TW-DS-FELL-0810-UK_0325.pdf,2,Refrigerant charge kg 0.80 0.80,
+TWM-10-R290,monobloc,weight kg,95,TW-DS-FELL-0810-UK_0325.pdf,2,"Weight, ready for operation kg 92 95",
+TWM-10-R290,monobloc,erp sound power level dB A,62,TW-DS-FELL-0810-UK_0325.pdf,1,Fell 10 54 44 40 57 62,Sound power EN 12102 column (last)
+TWM-10-R290,monobloc,rated capacity kW,10,TW-DS-FELL-0810-UK_0325.pdf,2,Rated heat output A7/W35 kW 8.00 10.00,
+TWM-10-R290,monobloc,width mm,1150,TW-DS-FELL-0810-UK_0325.pdf,2,1150 440,Front-view drawing; casing only
+TWM-10-R290,monobloc,height mm,850,TW-DS-FELL-0810-UK_0325.pdf,2,850,"Rotated label on the front-view drawing (text layer reads it reversed); casing only, +45 mm on feet"
+TWM-10-R290,monobloc,depth mm,440,TW-DS-FELL-0810-UK_0325.pdf,2,1150 440,Side-view drawing; casing only
+TWM-10-R290,monobloc,minimum water content litres,30,TW-DS-FELL-0810-UK_0325.pdf,2,Minimum system water volume litres 30 30,
+TWM-10-R290,monobloc,nominal flow rate l per min,28.7,TW-DS-FELL-0810-UK_0325.pdf,2,"Nominal flow rate, ΔT 5 K l/min 23.0 28.7",
+TWM-10-R290,monobloc,connection size,"G 1"" male",TW-DS-FELL-0810-UK_0325.pdf,2,"Heating circuit connections G 1"" male G 1"" male",
+TWM-10-R290,monobloc,breaker needed,25A Type C MCB,TW-DS-FELL-0810-UK_0325.pdf,2,"Circuit breaker, type C MCB A 20 25",
+TWM-10-R290,monobloc,Phase,1 PH,TW-DS-FELL-0810-UK_0325.pdf,2,Power supply 230 V / 1~ / 50 Hz,
+TWM-10-R290,monobloc,warranty,5 years standard - 7 years with a Tarnwell Partner,TW-DS-FELL-0810-UK_0325.pdf,1,"5 years as standard, 7 years with a Tarnwell Partner.",
+TWM-12-R290,monobloc,refrigerant type,R290,TW-DS-FELL-1214-UK_0325.pdf,2,Refrigerant R290 R290,
+TWM-12-R290,monobloc,refrigerant quantity kg,1.2,TW-DS-FELL-1214-UK_0325.pdf,2,Refrigerant charge kg 1.20 1.20,
+TWM-12-R290,monobloc,weight kg,118,TW-DS-FELL-1214-UK_0325.pdf,2,"Weight, ready for operation kg 118 121",
+TWM-12-R290,monobloc,erp sound power level dB A,61,TW-DS-FELL-1214-UK_0325.pdf,1,Fell 12 53 43 39 56 61,Sound power EN 12102 column (last)
+TWM-12-R290,monobloc,rated capacity kW,12,TW-DS-FELL-1214-UK_0325.pdf,2,Rated heat output A7/W35 kW 12.00 14.00,
+TWM-12-R290,monobloc,width mm,1250,TW-DS-FELL-1214-UK_0325.pdf,2,1250 460,Front-view drawing; casing only
+TWM-12-R290,monobloc,height mm,1050,TW-DS-FELL-1214-UK_0325.pdf,2,1050,"Rotated label on the front-view drawing (text layer reads it reversed); casing only, +45 mm on feet"
+TWM-12-R290,monobloc,depth mm,460,TW-DS-FELL-1214-UK_0325.pdf,2,1250 460,Side-view drawing; casing only
+TWM-12-R290,monobloc,minimum water content litres,45,TW-DS-FELL-1214-UK_0325.pdf,2,Minimum system water volume litres 45 45,
+TWM-12-R290,monobloc,nominal flow rate l per min,34.4,TW-DS-FELL-1214-UK_0325.pdf,2,"Nominal flow rate, ΔT 5 K l/min 34.4 40.2",
+TWM-12-R290,monobloc,connection size,"G 1¼"" male",TW-DS-FELL-1214-UK_0325.pdf,2,"Heating circuit connections G 1¼"" male G 1¼"" male",
+TWM-12-R290,monobloc,breaker needed,32A Type C MCB,TW-DS-FELL-1214-UK_0325.pdf,2,"Circuit breaker, type C MCB A 32 32",
+TWM-12-R290,monobloc,Phase,1 PH,TW-DS-FELL-1214-UK_0325.pdf,2,Power supply 230 V / 1~ / 50 Hz,
+TWM-12-R290,monobloc,warranty,5 years standard - 7 years with a Tarnwell Partner,TW-DS-FELL-1214-UK_0325.pdf,1,"5 years as standard, 7 years with a Tarnwell Partner.",
+TWM-14-R290,monobloc,refrigerant type,R290,TW-DS-FELL-1214-UK_0325.pdf,2,Refrigerant R290 R290,
+TWM-14-R290,monobloc,refrigerant quantity kg,1.2,TW-DS-FELL-1214-UK_0325.pdf,2,Refrigerant charge kg 1.20 1.20,
+TWM-14-R290,monobloc,weight kg,121,TW-DS-FELL-1214-UK_0325.pdf,2,"Weight, ready for operation kg 118 121",
+TWM-14-R290,monobloc,erp sound power level dB A,63,TW-DS-FELL-1214-UK_0325.pdf,1,Fell 14 55 45 41 58 63,Sound power EN 12102 column (last)
+TWM-14-R290,monobloc,rated capacity kW,14,TW-DS-FELL-1214-UK_0325.pdf,2,Rated heat output A7/W35 kW 12.00 14.00,
+TWM-14-R290,monobloc,width mm,1250,TW-DS-FELL-1214-UK_0325.pdf,2,1250 460,Front-view drawing; casing only
+TWM-14-R290,monobloc,height mm,1050,TW-DS-FELL-1214-UK_0325.pdf,2,1050,"Rotated label on the front-view drawing (text layer reads it reversed); casing only, +45 mm on feet"
+TWM-14-R290,monobloc,depth mm,460,TW-DS-FELL-1214-UK_0325.pdf,2,1250 460,Side-view drawing; casing only
+TWM-14-R290,monobloc,minimum water content litres,45,TW-DS-FELL-1214-UK_0325.pdf,2,Minimum system water volume litres 45 45,
+TWM-14-R290,monobloc,nominal flow rate l per min,40.2,TW-DS-FELL-1214-UK_0325.pdf,2,"Nominal flow rate, ΔT 5 K l/min 34.4 40.2",
+TWM-14-R290,monobloc,connection size,"G 1¼"" male",TW-DS-FELL-1214-UK_0325.pdf,2,"Heating circuit connections G 1¼"" male G 1¼"" male",
+TWM-14-R290,monobloc,breaker needed,32A Type C MCB,TW-DS-FELL-1214-UK_0325.pdf,2,"Circuit breaker, type C MCB A 32 32",
+TWM-14-R290,monobloc,Phase,1 PH,TW-DS-FELL-1214-UK_0325.pdf,2,Power supply 230 V / 1~ / 50 Hz,
+TWM-14-R290,monobloc,warranty,5 years standard - 7 years with a Tarnwell Partner,TW-DS-FELL-1214-UK_0325.pdf,1,"5 years as standard, 7 years with a Tarnwell Partner.",
+TWM-04-R290,monobloc,min isolator rating,20A,TW-IM-FELL-UK_issue4.pdf,3,"Rotary isolator, minimum (A) 20 20 25 32 40 40 20, 4 pole",
+TWM-04-R290,monobloc,breaker needed,16A Type C MCB,TW-IM-FELL-UK_issue4.pdf,3,"Circuit breaker, type C (A) 16 16 20 25 32 32 3 x 16",
+TWM-04-R290,monobloc,Phase,1 PH,TW-IM-FELL-UK_issue4.pdf,3,Supply 230 V 1~ 230 V 1~ 230 V 1~ 230 V 1~ 230 V 1~ 230 V 1~ 400 V 3N~,
+TWM-04-R290,monobloc,integral expansion vessel capacity,None (fit one to suit the system),TW-IM-FELL-UK_issue4.pdf,3,It has no expansion vessel: size and fit one to suit the system.,
+TWM-04-R290,monobloc,acceptable antifreeze,None - anti-freeze valves; do not fill with glycol,TW-IM-FELL-UK_issue4.pdf,3,"Fit the two anti-freeze valves outdoors, on the flow and return, at the lowest point. Do not fill the system with glycol.",
+TWM-06-R290,monobloc,min isolator rating,20A,TW-IM-FELL-UK_issue4.pdf,3,"Rotary isolator, minimum (A) 20 20 25 32 40 40 20, 4 pole",
+TWM-06-R290,monobloc,breaker needed,16A Type C MCB,TW-IM-FELL-UK_issue4.pdf,3,"Circuit breaker, type C (A) 16 16 20 25 32 32 3 x 16",
+TWM-06-R290,monobloc,Phase,1 PH,TW-IM-FELL-UK_issue4.pdf,3,Supply 230 V 1~ 230 V 1~ 230 V 1~ 230 V 1~ 230 V 1~ 230 V 1~ 400 V 3N~,
+TWM-06-R290,monobloc,integral expansion vessel capacity,None (fit one to suit the system),TW-IM-FELL-UK_issue4.pdf,3,It has no expansion vessel: size and fit one to suit the system.,
+TWM-06-R290,monobloc,acceptable antifreeze,None - anti-freeze valves; do not fill with glycol,TW-IM-FELL-UK_issue4.pdf,3,"Fit the two anti-freeze valves outdoors, on the flow and return, at the lowest point. Do not fill the system with glycol.",
+TWM-08-R290,monobloc,min isolator rating,25A,TW-IM-FELL-UK_issue4.pdf,3,"Rotary isolator, minimum (A) 20 20 25 32 40 40 20, 4 pole",
+TWM-08-R290,monobloc,breaker needed,20A Type C MCB,TW-IM-FELL-UK_issue4.pdf,3,"Circuit breaker, type C (A) 16 16 20 25 32 32 3 x 16",
+TWM-08-R290,monobloc,Phase,1 PH,TW-IM-FELL-UK_issue4.pdf,3,Supply 230 V 1~ 230 V 1~ 230 V 1~ 230 V 1~ 230 V 1~ 230 V 1~ 400 V 3N~,
+TWM-08-R290,monobloc,integral expansion vessel capacity,None (fit one to suit the system),TW-IM-FELL-UK_issue4.pdf,3,It has no expansion vessel: size and fit one to suit the system.,
+TWM-08-R290,monobloc,acceptable antifreeze,None - anti-freeze valves; do not fill with glycol,TW-IM-FELL-UK_issue4.pdf,3,"Fit the two anti-freeze valves outdoors, on the flow and return, at the lowest point. Do not fill the system with glycol.",
+TWM-10-R290,monobloc,min isolator rating,32A,TW-IM-FELL-UK_issue4.pdf,3,"Rotary isolator, minimum (A) 20 20 25 32 40 40 20, 4 pole",
+TWM-10-R290,monobloc,breaker needed,25A Type C MCB,TW-IM-FELL-UK_issue4.pdf,3,"Circuit breaker, type C (A) 16 16 20 25 32 32 3 x 16",
+TWM-10-R290,monobloc,Phase,1 PH,TW-IM-FELL-UK_issue4.pdf,3,Supply 230 V 1~ 230 V 1~ 230 V 1~ 230 V 1~ 230 V 1~ 230 V 1~ 400 V 3N~,
+TWM-10-R290,monobloc,integral expansion vessel capacity,None (fit one to suit the system),TW-IM-FELL-UK_issue4.pdf,3,It has no expansion vessel: size and fit one to suit the system.,
+TWM-10-R290,monobloc,acceptable antifreeze,None - anti-freeze valves; do not fill with glycol,TW-IM-FELL-UK_issue4.pdf,3,"Fit the two anti-freeze valves outdoors, on the flow and return, at the lowest point. Do not fill the system with glycol.",
+TWM-12-R290,monobloc,min isolator rating,40A,TW-IM-FELL-UK_issue4.pdf,3,"Rotary isolator, minimum (A) 20 20 25 32 40 40 20, 4 pole",
+TWM-12-R290,monobloc,breaker needed,32A Type C MCB,TW-IM-FELL-UK_issue4.pdf,3,"Circuit breaker, type C (A) 16 16 20 25 32 32 3 x 16",
+TWM-12-R290,monobloc,Phase,1 PH,TW-IM-FELL-UK_issue4.pdf,3,Supply 230 V 1~ 230 V 1~ 230 V 1~ 230 V 1~ 230 V 1~ 230 V 1~ 400 V 3N~,
+TWM-12-R290,monobloc,integral expansion vessel capacity,None (fit one to suit the system),TW-IM-FELL-UK_issue4.pdf,3,It has no expansion vessel: size and fit one to suit the system.,
+TWM-12-R290,monobloc,acceptable antifreeze,None - anti-freeze valves; do not fill with glycol,TW-IM-FELL-UK_issue4.pdf,3,"Fit the two anti-freeze valves outdoors, on the flow and return, at the lowest point. Do not fill the system with glycol.",
+TWM-14-R290,monobloc,min isolator rating,40A,TW-IM-FELL-UK_issue4.pdf,3,"Rotary isolator, minimum (A) 20 20 25 32 40 40 20, 4 pole",
+TWM-14-R290,monobloc,breaker needed,32A Type C MCB,TW-IM-FELL-UK_issue4.pdf,3,"Circuit breaker, type C (A) 16 16 20 25 32 32 3 x 16",
+TWM-14-R290,monobloc,Phase,1 PH,TW-IM-FELL-UK_issue4.pdf,3,Supply 230 V 1~ 230 V 1~ 230 V 1~ 230 V 1~ 230 V 1~ 230 V 1~ 400 V 3N~,
+TWM-14-R290,monobloc,integral expansion vessel capacity,None (fit one to suit the system),TW-IM-FELL-UK_issue4.pdf,3,It has no expansion vessel: size and fit one to suit the system.,
+TWM-14-R290,monobloc,acceptable antifreeze,None - anti-freeze valves; do not fill with glycol,TW-IM-FELL-UK_issue4.pdf,3,"Fit the two anti-freeze valves outdoors, on the flow and return, at the lowest point. Do not fill the system with glycol.",
+TWM-12T-R290,monobloc,min isolator rating,20A 4 pole,TW-IM-FELL-UK_issue4.pdf,3,"Rotary isolator, minimum (A) 20 20 25 32 40 40 20, 4 pole",
+TWM-12T-R290,monobloc,breaker needed,3 x 16A Type C MCB,TW-IM-FELL-UK_issue4.pdf,3,"Circuit breaker, type C (A) 16 16 20 25 32 32 3 x 16",
+TWM-12T-R290,monobloc,Phase,3 PH,TW-IM-FELL-UK_issue4.pdf,3,Supply 230 V 1~ 230 V 1~ 230 V 1~ 230 V 1~ 230 V 1~ 230 V 1~ 400 V 3N~,
+TWM-12T-R290,monobloc,integral expansion vessel capacity,None (fit one to suit the system),TW-IM-FELL-UK_issue4.pdf,3,It has no expansion vessel: size and fit one to suit the system.,
+TWM-12T-R290,monobloc,acceptable antifreeze,None - anti-freeze valves; do not fill with glycol,TW-IM-FELL-UK_issue4.pdf,3,"Fit the two anti-freeze valves outdoors, on the flow and return, at the lowest point. Do not fill the system with glycol.",
+TWS-I-CY,indoor,connection size,"1"" flat face",TW-PI-SPLIT-CY-02.pdf,1,"Water connections 1"" flat face",
+TWS-O06-R32,outdoor,rated capacity kW,6,TW-PI-SPLIT-OUT-02.pdf,1,Rated heating output at A7/W35 6 kW,
+TWS-O06-R32,outdoor,refrigerant type,R32,TW-PI-SPLIT-OUT-02.pdf,1,"Refrigerant, factory charge R32, 1.10 kg (enough for 10 m of pipe)",
+TWS-O06-R32,outdoor,refrigerant quantity kg,1.1,TW-PI-SPLIT-OUT-02.pdf,1,"Refrigerant, factory charge R32, 1.10 kg (enough for 10 m of pipe)",Factory charge for 10 m of pipe; +20 g/m beyond
+TWS-O06-R32,outdoor,breaker needed,16A Type C MCB,TW-PI-SPLIT-OUT-02.pdf,1,"Electrical supply 230 V, single phase, 16 A type C breaker",
+TWS-O06-R32,outdoor,Phase,1 PH,TW-PI-SPLIT-OUT-02.pdf,1,"Electrical supply 230 V, single phase, 16 A type C breaker",
+TWS-O06-R32,outdoor,erp sound power level dB A,56,TW-PI-SPLIT-OUT-02.pdf,1,Sound power 56 dB(A),
+TWS-O06-R32,outdoor,height mm,680,TW-PI-SPLIT-OUT-02.pdf,1,Size (H x W x D) 680 x 900 x 360 mm,
+TWS-O06-R32,outdoor,width mm,900,TW-PI-SPLIT-OUT-02.pdf,1,Size (H x W x D) 680 x 900 x 360 mm,
+TWS-O06-R32,outdoor,depth mm,360,TW-PI-SPLIT-OUT-02.pdf,1,Size (H x W x D) 680 x 900 x 360 mm,
+TWS-O06-R32,outdoor,weight kg,52,TW-PI-SPLIT-OUT-02.pdf,1,Net weight / shipping weight 52 kg / 58 kg,
+TWS-O08-R32,outdoor,rated capacity kW,8,TW-PI-SPLIT-OUT-02.pdf,1,Rated heating output at A7/W35 8 kW,
+TWS-O08-R32,outdoor,refrigerant type,R32,TW-PI-SPLIT-OUT-02.pdf,1,"Refrigerant, factory charge R32, 1.10 kg (enough for 10 m of pipe)",
+TWS-O08-R32,outdoor,refrigerant quantity kg,1.1,TW-PI-SPLIT-OUT-02.pdf,1,"Refrigerant, factory charge R32, 1.10 kg (enough for 10 m of pipe)",Factory charge for 10 m of pipe; +20 g/m beyond
+TWS-O08-R32,outdoor,breaker needed,20A Type C MCB,TW-PI-SPLIT-OUT-02.pdf,1,"Electrical supply 230 V, single phase, 20 A type C breaker",
+TWS-O08-R32,outdoor,Phase,1 PH,TW-PI-SPLIT-OUT-02.pdf,1,"Electrical supply 230 V, single phase, 20 A type C breaker",
+TWS-O08-R32,outdoor,erp sound power level dB A,58,TW-PI-SPLIT-OUT-02.pdf,1,Sound power 58 dB(A),
+TWS-O08-R32,outdoor,height mm,680,TW-PI-SPLIT-OUT-02.pdf,1,Size (H x W x D) 680 x 900 x 360 mm,
+TWS-O08-R32,outdoor,width mm,900,TW-PI-SPLIT-OUT-02.pdf,1,Size (H x W x D) 680 x 900 x 360 mm,
+TWS-O08-R32,outdoor,depth mm,360,TW-PI-SPLIT-OUT-02.pdf,1,Size (H x W x D) 680 x 900 x 360 mm,
+TWS-O08-R32,outdoor,weight kg,55,TW-PI-SPLIT-OUT-02.pdf,1,Net weight / shipping weight 55 kg / 61 kg,
+TWS-I-WM,indoor,connection size,"1"" flat face",TW-PI-SPLIT-WM-02.pdf,1,"Water connections 1"" flat face",
+TWS-I-WM,indoor,integral expansion vessel capacity,10 litres,TW-PI-SPLIT-WM-02.pdf,1,Expansion vessel 10 litres,

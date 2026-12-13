@@ -1,0 +1,685 @@
+model_no,flow_temp,outdoor_temp,capacity_kw,includes_defrost,source_file,page,defrost_source_text
+TWC-05-R32,35,-15,3.8,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,35,-10,4.3,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,35,-7,4.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,35,-5,4.9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,35,-3,5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,35,0,5.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,35,2,5.4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,35,7,6.4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,35,12,7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,40,-15,3.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,40,-10,4.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,40,-7,4.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,40,-5,4.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,40,-3,4.9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,40,0,5.1,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,40,2,5.3,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,40,7,6.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,40,12,6.8,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,45,-15,3.6,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,45,-10,4.1,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,45,-7,4.4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,45,-5,4.6,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,45,-3,4.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,45,0,5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,45,2,5.1,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,45,7,6.1,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,45,12,6.6,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,50,-15,3.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,50,-10,4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,50,-7,4.3,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,50,-5,4.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,50,-3,4.6,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,50,0,4.8,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,50,2,5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,50,7,5.9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,50,12,6.4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,55,-15,3.4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,55,-10,3.8,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,55,-7,4.1,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,55,-5,4.3,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,55,-3,4.4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,55,0,4.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,55,2,4.8,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,55,7,5.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,55,12,6.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,60,-15,3.3,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,60,-10,3.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,60,-7,4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,60,-5,4.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,60,-3,4.3,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,60,0,4.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,60,2,4.6,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,60,7,5.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-05-R32,60,12,6,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,35,-15,5.4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,35,-10,6,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,35,-7,6.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,35,-5,6.8,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,35,-3,7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,35,0,7.3,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,35,2,7.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,35,7,8.9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,35,12,9.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,40,-15,5.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,40,-10,5.9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,40,-7,6.4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,40,-5,6.6,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,40,-3,6.8,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,40,0,7.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,40,2,7.4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,40,7,8.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,40,12,9.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,45,-15,5.1,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,45,-10,5.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,45,-7,6.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,45,-5,6.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,45,-3,6.6,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,45,0,7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,45,2,7.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,45,7,8.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,45,12,9.3,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,50,-15,4.9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,50,-10,5.6,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,50,-7,6,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,50,-5,6.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,50,-3,6.4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,50,0,6.8,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,50,2,6.9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,50,7,8.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,50,12,9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,55,-15,4.8,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,55,-10,5.4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,55,-7,5.8,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,55,-5,6,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,55,-3,6.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,55,0,6.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,55,2,6.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,55,7,7.9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,55,12,8.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,60,-15,4.6,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,60,-10,5.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,60,-7,5.6,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,60,-5,5.8,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,60,-3,6,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,60,0,6.3,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,60,2,6.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,60,7,7.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-07-R32,60,12,8.4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,35,-15,6.9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,35,-10,7.8,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,35,-7,8.4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,35,-5,8.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,35,-3,9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,35,0,9.4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,35,2,9.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,35,7,11.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,35,12,12.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,40,-15,6.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,40,-10,7.6,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,40,-7,8.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,40,-5,8.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,40,-3,8.8,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,40,0,9.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,40,2,9.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,40,7,11.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,40,12,12.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,45,-15,6.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,45,-10,7.4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,45,-7,8,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,45,-5,8.3,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,45,-3,8.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,45,0,9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,45,2,9.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,45,7,10.9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,45,12,11.9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,50,-15,6.3,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,50,-10,7.1,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,50,-7,7.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,50,-5,8,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,50,-3,8.3,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,50,0,8.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,50,2,8.9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,50,7,10.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,50,12,11.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,55,-15,6.1,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,55,-10,6.9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,55,-7,7.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,55,-5,7.8,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,55,-3,8,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,55,0,8.4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,55,2,8.6,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,55,7,10.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,55,12,11.1,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,60,-15,5.9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,60,-10,6.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,60,-7,7.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,60,-5,7.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,60,-3,7.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,60,0,8.1,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,60,2,8.3,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,60,7,9.9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-09-R32,60,12,10.8,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,35,-15,8.4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,35,-10,9.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,35,-7,10.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,35,-5,10.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,35,-3,11,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,35,0,11.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,35,2,11.9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,35,7,14,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,35,12,15.3,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,40,-15,8.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,40,-10,9.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,40,-7,10,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,40,-5,10.4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,40,-3,10.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,40,0,11.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,40,2,11.6,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,40,7,13.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,40,12,14.9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,45,-15,8,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,45,-10,9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,45,-7,9.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,45,-5,10.1,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,45,-3,10.4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,45,0,11,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,45,2,11.3,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,45,7,13.3,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,45,12,14.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,50,-15,7.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,50,-10,8.7,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,50,-7,9.4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,50,-5,9.8,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,50,-3,10.1,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,50,0,10.6,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,50,2,10.9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,50,7,12.9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,50,12,14.1,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,55,-15,7.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,55,-10,8.4,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,55,-7,9.1,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,55,-5,9.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,55,-3,9.8,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,55,0,10.3,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,55,2,10.6,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,55,7,12.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,55,12,13.6,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,60,-15,7.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,60,-10,8.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,60,-7,8.8,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,60,-5,9.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,60,-3,9.5,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,60,0,9.9,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,60,2,10.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,60,7,12.1,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWC-11-R32,60,12,13.2,No,FellClassic_TD_0924.pdf,2,Defrost losses are not included in these figures.
+TWM-04-R290,35,-15,3.1,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,35,-10,3.5,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,35,-7,3.8,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,35,-5,4,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,35,-3,4.1,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,35,0,4.3,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,35,2,4.4,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,35,7,5.2,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,35,12,5.7,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,40,-15,3,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,40,-10,3.4,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,40,-7,3.7,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,40,-5,3.9,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,40,-3,4,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,40,0,4.2,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,40,2,4.3,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,40,7,5.1,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,40,12,5.5,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,45,-15,3,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,45,-10,3.3,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,45,-7,3.6,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,45,-5,3.8,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,45,-3,3.9,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,45,0,4.1,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,45,2,4.2,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,45,7,4.9,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,45,12,5.4,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,50,-15,2.9,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,50,-10,3.2,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,50,-7,3.5,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,50,-5,3.6,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,50,-3,3.8,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,50,0,3.9,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,50,2,4,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,50,7,4.8,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,50,12,5.2,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,55,-15,2.8,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,55,-10,3.1,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,55,-7,3.4,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,55,-5,3.5,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,55,-3,3.6,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,55,0,3.8,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,55,2,3.9,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,55,7,4.6,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,55,12,5.1,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,65,-15,2.6,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,65,-10,2.9,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,65,-7,3.2,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,65,-5,3.3,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,65,-3,3.4,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,65,0,3.6,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,65,2,3.7,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,65,7,4.3,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,65,12,4.7,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,75,-15,2.4,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,75,-10,2.7,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,75,-7,2.9,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,75,-5,3,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,75,-3,3.1,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,75,0,3.3,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,75,2,3.3,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,75,7,4,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-04-R290,75,12,4.3,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,35,-15,4.7,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,35,-10,5.3,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,35,-7,5.7,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,35,-5,5.9,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,35,-3,6.1,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,35,0,6.4,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,35,2,6.6,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,35,7,7.8,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,35,12,8.5,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,40,-15,4.6,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,40,-10,5.1,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,40,-7,5.6,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,40,-5,5.8,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,40,-3,6,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,40,0,6.3,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,40,2,6.4,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,40,7,7.6,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,40,12,8.3,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,45,-15,4.4,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,45,-10,5,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,45,-7,5.4,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,45,-5,5.6,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,45,-3,5.8,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,45,0,6.1,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,45,2,6.3,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,45,7,7.4,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,45,12,8.1,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,50,-15,4.3,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,50,-10,4.9,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,50,-7,5.2,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,50,-5,5.5,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,50,-3,5.6,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,50,0,5.9,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,50,2,6.1,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,50,7,7.2,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,50,12,7.8,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,55,-15,4.2,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,55,-10,4.7,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,55,-7,5.1,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,55,-5,5.3,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,55,-3,5.4,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,55,0,5.7,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,55,2,5.9,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,55,7,6.9,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,55,12,7.6,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,65,-15,3.9,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,65,-10,4.4,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,65,-7,4.7,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,65,-5,4.9,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,65,-3,5.1,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,65,0,5.3,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,65,2,5.5,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,65,7,6.5,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,65,12,7.1,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,75,-15,3.6,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,75,-10,4,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,75,-7,4.3,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,75,-5,4.5,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,75,-3,4.7,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,75,0,4.9,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,75,2,5,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,75,7,5.9,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-06-R290,75,12,6.5,Yes,TW-DS-FELL-0406-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,35,-15,6.2,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,35,-10,7,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,35,-7,7.6,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,35,-5,7.9,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,35,-3,8.2,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,35,0,8.6,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,35,2,8.8,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,35,7,10.4,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,35,12,11.4,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,40,-15,6.1,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,40,-10,6.9,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,40,-7,7.4,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,40,-5,7.7,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,40,-3,8,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,40,0,8.3,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,40,2,8.6,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,40,7,10.1,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,40,12,11.1,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,45,-15,5.9,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,45,-10,6.7,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,45,-7,7.2,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,45,-5,7.5,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,45,-3,7.8,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,45,0,8.1,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,45,2,8.4,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,45,7,9.9,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,45,12,10.8,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,50,-15,5.7,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,50,-10,6.5,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,50,-7,7,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,50,-5,7.3,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,50,-3,7.5,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,50,0,7.9,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,50,2,8.1,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,50,7,9.6,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,50,12,10.5,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,55,-15,5.6,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,55,-10,6.3,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,55,-7,6.8,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,55,-5,7,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,55,-3,7.3,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,55,0,7.6,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,55,2,7.8,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,55,7,9.3,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,55,12,10.1,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,65,-15,5.2,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,65,-10,5.8,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,65,-7,6.3,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,65,-5,6.6,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,65,-3,6.8,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,65,0,7.1,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,65,2,7.3,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,65,7,8.6,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,65,12,9.4,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,75,-15,4.7,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,75,-10,5.4,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,75,-7,5.8,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,75,-5,6,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,75,-3,6.2,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,75,0,6.5,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,75,2,6.7,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,75,7,7.9,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-08-R290,75,12,8.6,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,35,-15,7.8,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,35,-10,8.8,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,35,-7,9.5,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,35,-5,9.9,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,35,-3,10.2,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,35,0,10.7,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,35,2,11,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,35,7,13,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,35,12,14.2,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,40,-15,7.6,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,40,-10,8.6,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,40,-7,9.3,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,40,-5,9.7,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,40,-3,9.9,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,40,0,10.4,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,40,2,10.7,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,40,7,12.7,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,40,12,13.8,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,45,-15,7.4,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,45,-10,8.4,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,45,-7,9,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,45,-5,9.4,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,45,-3,9.7,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,45,0,10.2,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,45,2,10.5,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,45,7,12.4,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,45,12,13.5,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,50,-15,7.2,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,50,-10,8.1,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,50,-7,8.7,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,50,-5,9.1,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,50,-3,9.4,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,50,0,9.8,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,50,2,10.1,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,50,7,12,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,50,12,13.1,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,55,-15,6.9,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,55,-10,7.8,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,55,-7,8.5,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,55,-5,8.8,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,55,-3,9.1,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,55,0,9.5,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,55,2,9.8,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,55,7,11.6,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,55,12,12.6,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,65,-15,6.5,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,65,-10,7.3,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,65,-7,7.9,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,65,-5,8.2,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,65,-3,8.5,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,65,0,8.9,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,65,2,9.1,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,65,7,10.8,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,65,12,11.8,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,75,-15,5.9,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,75,-10,6.7,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,75,-7,7.2,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,75,-5,7.5,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,75,-3,7.8,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,75,0,8.1,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,75,2,8.4,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,75,7,9.9,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-10-R290,75,12,10.8,Yes,TW-DS-FELL-0810-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,35,-15,9.4,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,35,-10,10.6,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,35,-7,11.4,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,35,-5,11.9,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,35,-3,12.2,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,35,0,12.8,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,35,2,13.2,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,35,7,15.6,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,35,12,17,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,40,-15,9.1,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,40,-10,10.3,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,40,-7,11.1,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,40,-5,11.6,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,40,-3,11.9,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,40,0,12.5,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,40,2,12.9,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,40,7,15.2,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,40,12,16.6,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,45,-15,8.9,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,45,-10,10,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,45,-7,10.8,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,45,-5,11.3,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,45,-3,11.6,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,45,0,12.2,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,45,2,12.5,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,45,7,14.8,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,45,12,16.2,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,50,-15,8.6,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,50,-10,9.7,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,50,-7,10.5,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,50,-5,10.9,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,50,-3,11.3,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,50,0,11.8,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,50,2,12.1,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,50,7,14.4,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,50,12,15.7,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,55,-15,8.3,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,55,-10,9.4,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,55,-7,10.1,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,55,-5,10.6,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,55,-3,10.9,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,55,0,11.4,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,55,2,11.7,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,55,7,13.9,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,55,12,15.2,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,65,-15,7.8,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,65,-10,8.8,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,65,-7,9.5,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,65,-5,9.9,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,65,-3,10.2,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,65,0,10.7,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,65,2,11,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,65,7,12.9,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,65,12,14.1,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,75,-15,7.1,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,75,-10,8,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,75,-7,8.7,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,75,-5,9,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,75,-3,9.3,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,75,0,9.8,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,75,2,10,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,75,7,11.9,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-12-R290,75,12,13,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,35,-15,10.9,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,35,-10,12.3,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,35,-7,13.3,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,35,-5,13.9,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,35,-3,14.3,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,35,0,15,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,35,2,15.4,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,35,7,18.2,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,35,12,19.9,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,40,-15,10.6,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,40,-10,12,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,40,-7,13,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,40,-5,13.5,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,40,-3,13.9,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,40,0,14.6,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,40,2,15,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,40,7,17.7,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,40,12,19.4,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,45,-15,10.4,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,45,-10,11.7,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,45,-7,12.6,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,45,-5,13.2,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,45,-3,13.6,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,45,0,14.2,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,45,2,14.6,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,45,7,17.3,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,45,12,18.9,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,50,-15,10,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,50,-10,11.3,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,50,-7,12.2,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,50,-5,12.8,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,50,-3,13.1,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,50,0,13.8,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,50,2,14.2,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,50,7,16.7,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,50,12,18.3,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,55,-15,9.7,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,55,-10,11,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,55,-7,11.8,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,55,-5,12.3,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,55,-3,12.7,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,55,0,13.3,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,55,2,13.7,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,55,7,16.2,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,55,12,17.7,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,65,-15,9.1,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,65,-10,10.2,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,65,-7,11,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,65,-5,11.5,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,65,-3,11.9,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,65,0,12.4,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,65,2,12.8,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,65,7,15.1,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,65,12,16.5,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,75,-15,8.3,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,75,-10,9.4,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,75,-7,10.1,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,75,-5,10.5,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,75,-3,10.9,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,75,0,11.4,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,75,2,11.7,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,75,7,13.8,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWM-14-R290,75,12,15.1,Yes,TW-DS-FELL-1214-UK_0325.pdf,2,"Integrated values to EN 14511, including the effect of defrost cycles."
+TWS-O06-R32,35,-15,4.5,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,35,-10,5.1,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,35,-7,5.5,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,35,-5,5.7,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,35,-3,5.9,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,35,0,6.2,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,35,2,6.3,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,35,7,7.5,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,35,12,8.2,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,40,-15,4.4,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,40,-10,4.9,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,40,-7,5.3,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,40,-5,5.6,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,40,-3,5.7,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,40,0,6,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,40,2,6.2,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,40,7,7.3,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,40,12,8,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,45,-15,4.3,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,45,-10,4.8,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,45,-7,5.2,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,45,-5,5.4,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,45,-3,5.6,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,45,0,5.9,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,45,2,6,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,45,7,7.1,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,45,12,7.8,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,50,-15,4.1,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,50,-10,4.7,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,50,-7,5,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,50,-5,5.2,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,50,-3,5.4,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,50,0,5.7,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,50,2,5.8,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,50,7,6.9,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,50,12,7.5,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,55,-15,4,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,55,-10,4.5,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,55,-7,4.9,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,55,-5,5.1,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,55,-3,5.2,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,55,0,5.5,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,55,2,5.6,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,55,7,6.7,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O06-R32,55,12,7.3,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,35,-15,6,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,35,-10,6.8,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,35,-7,7.3,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,35,-5,7.6,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,35,-3,7.8,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,35,0,8.2,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,35,2,8.4,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,35,7,10,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,35,12,10.9,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,40,-15,5.8,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,40,-10,6.6,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,40,-7,7.1,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,40,-5,7.4,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,40,-3,7.6,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,40,0,8,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,40,2,8.2,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,40,7,9.7,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,40,12,10.6,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,45,-15,5.7,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,45,-10,6.4,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,45,-7,6.9,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,45,-5,7.2,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,45,-3,7.4,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,45,0,7.8,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,45,2,8,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,45,7,9.5,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,45,12,10.4,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,50,-15,5.5,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,50,-10,6.2,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,50,-7,6.7,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,50,-5,7,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,50,-3,7.2,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,50,0,7.6,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,50,2,7.8,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,50,7,9.2,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,50,12,10,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,55,-15,5.3,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,55,-10,6,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,55,-7,6.5,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,55,-5,6.8,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,55,-3,7,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,55,0,7.3,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,55,2,7.5,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,55,7,8.9,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
+TWS-O08-R32,55,12,9.7,Yes,TW-PI-SPLIT-OUT-02.pdf,2,"Values are integrated over a full cycle, defrost included, and are the same with either indoor unit."
