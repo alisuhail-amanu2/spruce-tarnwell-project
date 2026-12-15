@@ -1,0 +1,4 @@
+polars>=1.0
+openpyxl>=3.1
+fastexcel>=0.11
+marimo>=0.10
