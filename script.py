@@ -304,6 +304,8 @@ def _(FLOW_TEMPS, OUTDOOR_TEMPS, PDF_DATA, clean_code, latest_documents, pl):
         )
         .filter(pl.col("flow_temp").is_in(FLOW_TEMPS) & pl.col("outdoor_temp").is_in(OUTDOOR_TEMPS))
     )
+
+    pdf_specs
     return pdf_capacity, pdf_specs
 
 
@@ -371,6 +373,8 @@ def _(SCOP_COLS, mcs, pl, specs):
         )
         .sort("Product Name", "Certificate Number")
     )
+
+    merged_product_and_mcs_data
     return (merged_product_and_mcs_data,)
 
 
@@ -446,6 +450,7 @@ def _(BRAND_NAME, merged_meta_and_scop_data, pl, specs):
             ).alias("Name")
         )
     )
+
     return (meta_and_scop_data,)
 
 
@@ -462,6 +467,7 @@ def _(mo):
 @app.cell
 def _(BRAND_NAME, SCOP_COLS, meta_and_scop_data, pl, tidy_model):
     template_data = meta_and_scop_data.select(
+    
         # --- meta data tab: required (peach) columns
         pl.lit(BRAND_NAME).alias("brand"),
         pl.col("Range").alias("range"),
@@ -479,6 +485,7 @@ def _(BRAND_NAME, SCOP_COLS, meta_and_scop_data, pl, tidy_model):
         pl.col("Refrigerant").alias("refrigerant type"),
         pl.col("refrigerant quantity kg").cast(pl.Float64),
         pl.col("Certificate Number").alias("mcs certificate numbers"),
+    
         # --- meta data tab: optional columns the PDFs support
         pl.col("minimum water content litres").cast(pl.Float64),
         pl.col("nominal flow rate l per min").cast(pl.Float64),
@@ -491,6 +498,7 @@ def _(BRAND_NAME, SCOP_COLS, meta_and_scop_data, pl, tidy_model):
         pl.col("acceptable antifreeze"),
         pl.col("warranty"),
         pl.col("coastal location restriction"),
+    
         # --- SCOPs tab: 'SCOP 35C' -> '35' ... 'SCOP 55C' -> '55'
         *[pl.col(c).alias(c.removeprefix("SCOP ").removesuffix("C")) for c in SCOP_COLS],
     )
@@ -537,7 +545,7 @@ def _(REQUIRED_CAPACITY_ROWS, capacity_data, pl, template_data):
     assert final_template_data["name"].is_unique().all(), "Duplicate names remain"
     print(f"{final_template_data.height} entries remain")
 
-    final_template_data
+    final_capacity_data
     return final_capacity_data, final_template_data
 
 
@@ -600,7 +608,7 @@ def _(
     assert capacity_tab.height == meta_tab.height * REQUIRED_CAPACITY_ROWS, \
         f"Expected {meta_tab.height * REQUIRED_CAPACITY_ROWS} capacity rows, got {capacity_tab.height}"
 
-    # Write into a copy of the template (never edit the template itself)
+    # Write into a copy of the template
     Path(OUTPUT).parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(TEMPLATE, OUTPUT)
     _wb = load_workbook(OUTPUT)
